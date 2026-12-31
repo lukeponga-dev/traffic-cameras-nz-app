@@ -5,7 +5,7 @@ export type Camera = {
   latitude: number;
   longitude: number;
   direction: string;
-  status: 'Active' | 'Under Maintenance';
+  status: 'Active' | 'Under Maintenance' | 'Unavailable' | 'Status unverified';
   imageUrl: string;
   description?: string;
   group?: string;

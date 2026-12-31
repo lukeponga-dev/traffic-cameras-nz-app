@@ -1,61 +1,48 @@
-
+import { cache } from 'react';
 import type { Camera } from './types';
-import camerasData from '../../LiveCamerasNZTA_Public_View_-6147078836172911308.json';
+import { NZTA_CAMERA_FEED, parseCameraFeed } from './camera-feed';
+import fallback from './camera-snapshot.json';
+import legacy from '../../LiveCamerasNZTA_Public_View_-6147078836172911308.json';
 
-let cameraCache: Camera[] | null = null;
-
-function processCameraData(data: any): Camera[] {
-  if (!data || !Array.isArray(data.features)) {
-    console.error("Invalid GeoJSON structure received:", data);
-    return [];
-  }
-
-  return data.features.map((feature: any): Camera | null => {
-    if (feature.type !== 'Feature' || !feature.properties || !feature.geometry) {
-      return null;
-    }
-    
-    const cam = feature.properties;
-    const coords = feature.geometry.coordinates;
-
-    // Ensure essential fields are present
-    if (!cam.id || !cam.name || !cam.region || !coords || coords.length < 2) {
-      return null;
-    }
-
-    const isOffline = cam.offline === 'true' || cam.offline === true;
-    const isUnderMaintenance = cam.underMaintenance === 'true' || cam.underMaintenance === true;
-
-    return {
-      id: String(cam.id),
-      name: cam.name,
-      region: cam.region.name,
-      latitude: coords[1],
-      longitude: coords[0],
-      direction: cam.direction || 'N/A',
-      status: isOffline || isUnderMaintenance ? 'Under Maintenance' : 'Active',
-      imageUrl: `https://trafficnz.info${cam.imageUrl}`,
-      description: cam.description,
-      highway: cam.highway,
-    };
-  }).filter((c): c is Camera => c !== null);
+// Keep saved legacy IDs navigable without representing retired cameras as active.
+function unavailableLegacyCameras(current: Camera[]): Camera[] {
+  const ids = new Set(current.map(c => c.id));
+  return legacy.features.flatMap(feature => {
+    const { properties: c, geometry } = feature;
+    const [longitude, latitude] = geometry.coordinates;
+    const id = String(c.id);
+    if (ids.has(id) || !c.name || !c.region?.name || !Number.isFinite(latitude) || !Number.isFinite(longitude)) return [];
+    return [{
+      id, name: c.name, region: c.region.name, latitude, longitude,
+      direction: c.direction || 'N/A', status: 'Unavailable' as const,
+      imageUrl: '', description: c.description || undefined, highway: c.highway || undefined,
+    }];
+  });
 }
 
-export function getAllCameras(): Camera[] {
-  if (cameraCache) {
-    return cameraCache;
-  }
-  
+// Revalidate the catalogue every five minutes; the committed provider snapshot
+// keeps the map usable during outages, but its status is explicitly stale.
+export const getCameraCatalogue = cache(async () => {
   try {
-    cameraCache = processCameraData(camerasData);
-    return cameraCache;
+    const response = await fetch(NZTA_CAMERA_FEED, {
+      headers: { Accept: 'application/json' },
+      next: { revalidate: 300 },
+      signal: AbortSignal.timeout(8000),
+    });
+    if (!response.ok) throw new Error('NZTA HTTP ' + response.status);
+    return { cameras: parseCameraFeed(await response.json()), stale: false };
   } catch (error) {
-    console.error("Failed to process local camera data:", error);
-    return [];
+    console.warn('Using fallback camera catalogue', error instanceof Error ? error.message : 'unknown error');
+    return { cameras: parseCameraFeed(fallback).map(c => ({ ...c, status: 'Status unverified' as const })), stale: true };
   }
+});
+
+export async function getFavoriteCatalogue() {
+  const catalogue = await getCameraCatalogue();
+  return { ...catalogue, cameras: [...catalogue.cameras, ...unavailableLegacyCameras(catalogue.cameras)] };
 }
 
-export function getCameraById(id: string): Camera | undefined {
-    const cameras = getAllCameras();
-    return cameras.find(camera => camera.id === id);
+export async function getCameraById(id: string): Promise<Camera | undefined> {
+  const { cameras } = await getFavoriteCatalogue();
+  return cameras.find(camera => camera.id === id);
 }

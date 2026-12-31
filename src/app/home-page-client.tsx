@@ -20,7 +20,7 @@ import { Separator } from '@/components/ui/separator';
 
 type LatLng = { lat: number; lng: number };
 
-export default function HomePageClient({ cameras: initialCameras }: { cameras: Camera[] }) {
+export default function HomePageClient({ cameras: initialCameras, catalogueStale }: { cameras: Camera[]; catalogueStale: boolean }) {
     const [searchTerm, setSearchTerm] = useState('');
     const [selectedCamera, setSelectedCamera] = useState<Camera | null>(null);
     const [userLocation, setUserLocation] = useState<LatLng | null>(null);
@@ -148,6 +148,7 @@ export default function HomePageClient({ cameras: initialCameras }: { cameras: C
                 showSidebarToggle={true}
             />
             <main className="flex-1 relative pt-16">
+                 {catalogueStale && <p role="status" className="absolute top-16 left-0 right-0 z-30 bg-background/90 p-2 text-center text-sm text-amber-500">Camera catalogue temporarily unavailable; using saved data.</p>}
                  <Sidebar>
                     <SidebarHeader>
                         <div className="relative w-full">

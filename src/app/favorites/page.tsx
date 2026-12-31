@@ -1,5 +1,5 @@
 
-import { getAllCameras } from '@/lib/data';
+import { getFavoriteCatalogue } from '@/lib/data';
 import FavoritesList from '@/components/favorites-list';
 import { Separator } from '@/components/ui/separator';
 import { Header } from '@/components/header';
@@ -8,8 +8,8 @@ export const metadata = {
   title: 'My Favorite Cameras',
 };
 
-export default function FavoritesPage() {
-    const cameras = getAllCameras();
+export default async function FavoritesPage() {
+    const { cameras, stale } = await getFavoriteCatalogue();
     return (
         <div className="h-screen w-screen flex flex-col bg-background">
              <Header />
@@ -18,6 +18,7 @@ export default function FavoritesPage() {
                     <h1 className="text-3xl font-bold tracking-tight">Favorite Cameras</h1>
                     <p className="text-muted-foreground">Your saved cameras for quick access.</p>
                 </div>
+                {stale && <p role="status" className="mb-4 text-sm text-amber-500">Camera catalogue temporarily unavailable; showing saved data.</p>}
                 <Separator className="mb-8" />
                 <FavoritesList allCameras={cameras} />
             </main>

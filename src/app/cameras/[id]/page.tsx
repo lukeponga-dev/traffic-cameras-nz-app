@@ -10,11 +10,12 @@ import CameraMap from "@/components/camera-map";
 import LiveImage from "@/components/live-image";
 
 type Props = {
-    params: { id: string };
+    params: Promise<{ id: string }>;
 };
 
 export async function generateMetadata({ params }: Props) {
-    const camera = getCameraById(params.id);
+    const { id } = await params;
+    const camera = await getCameraById(id);
     if (!camera) {
         return { title: 'Camera Not Found' };
     }
@@ -24,9 +25,9 @@ export async function generateMetadata({ params }: Props) {
     };
 }
 
-export default function CameraPage({ params }: Props) {
-    const { id } = params;
-    const camera = getCameraById(id);
+export default async function CameraPage({ params }: Props) {
+    const { id } = await params;
+    const camera = await getCameraById(id);
 
     if (!camera) {
         notFound();
@@ -61,7 +62,7 @@ export default function CameraPage({ params }: Props) {
                         </CardHeader>
                         <CardContent className="grid grid-cols-1 gap-4 text-sm">
                             {camera.description && <p className="text-muted-foreground">{camera.description}</p>}
-                            <div className="flex items-center gap-2 p-3 bg-green-100/10 text-green-400 border border-green-500/20 rounded-lg">
+                            <div className={camera.status === "Active" ? "flex items-center gap-2 p-3 bg-green-100/10 text-green-400 border border-green-500/20 rounded-lg" : "flex items-center gap-2 p-3 bg-muted text-muted-foreground rounded-lg"}>
                                 <CheckCircle2 className="h-4 w-4" />
                                 <span className="font-semibold">{camera.status}</span>
                             </div>

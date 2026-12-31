@@ -1,0 +1,5325 @@
+{
+  "capturedAt": "2027-01-01T00:53:00+13:00",
+  "response": {
+    "camera": [
+      {
+        "id": 714,
+        "name": "SH1 Tinwald ",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.919632,
+        "longitude": 171.721055,
+        "direction": "Southbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/714.jpg",
+        "description": "South along Hinds Highway from Lagmhor Rd",
+        "highway": "SH1",
+        "group": "NA"
+      },
+      {
+        "id": 831,
+        "name": "SH1 Tinwald North",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.919508,
+        "longitude": 171.721221,
+        "direction": "Northbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/831.jpg",
+        "description": "North along Hinds Highway from Lagmhor Rd",
+        "highway": "SH1",
+        "group": "SH1"
+      },
+      {
+        "id": 653,
+        "name": "SH20 May Rd Overbridge",
+        "region": {
+          "id": 2,
+          "name": "Auckland"
+        },
+        "latitude": -36.90943,
+        "longitude": 174.73442,
+        "direction": "Northbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/653.jpg",
+        "description": "North along Sth Wstn Mwy from May Rd",
+        "highway": "SH20",
+        "group": "NA"
+      },
+      {
+        "id": 654,
+        "name": "SH16 Carrington Rd Overbridge",
+        "region": {
+          "id": 2,
+          "name": "Auckland"
+        },
+        "latitude": -36.87173,
+        "longitude": 174.71018,
+        "direction": "Eastbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/654.jpg",
+        "description": "East along Nth Wstn Mwy from Carrington Rd",
+        "highway": "SH16",
+        "group": "NA"
+      },
+      {
+        "id": 655,
+        "name": "SH16/20 Interchange South",
+        "region": {
+          "id": 2,
+          "name": "Auckland"
+        },
+        "latitude": -36.871997,
+        "longitude": 174.704836,
+        "direction": "Southbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/655.jpg",
+        "description": "South from Nth Wstn Mwy to Waterview Tunnel\r\n",
+        "highway": "SH16",
+        "group": "NA"
+      },
+      {
+        "id": 818,
+        "name": "SH1 McClymonts Rd Overbridge",
+        "region": {
+          "id": 2,
+          "name": "Auckland"
+        },
+        "latitude": -36.724252,
+        "longitude": 174.713939,
+        "direction": "Northbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/818.jpg",
+        "description": "North along Nthn Mwy from McClymonts Rd",
+        "highway": "SH1",
+        "group": "SH1"
+      },
+      {
+        "id": 819,
+        "name": "SH1 Tirohanga Whanui Bridge",
+        "region": {
+          "id": 2,
+          "name": "Auckland"
+        },
+        "latitude": -36.728623,
+        "longitude": 174.7143,
+        "direction": "Northbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/819.jpg",
+        "description": "North along Nthn Mwy towards Tirohanga Whanui Bridge",
+        "highway": "SH1",
+        "group": "SH1"
+      },
+      {
+        "id": 820,
+        "name": "SH1 Rosedale",
+        "region": {
+          "id": 2,
+          "name": "Auckland"
+        },
+        "latitude": -36.743377,
+        "longitude": 174.720401,
+        "direction": "Southbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/820.jpg",
+        "description": "South along Nthn Mwy in Rosedale area",
+        "highway": "SH1",
+        "group": "SH1"
+      },
+      {
+        "id": 821,
+        "name": "SH1 Constellation Dr",
+        "region": {
+          "id": 2,
+          "name": "Auckland"
+        },
+        "latitude": -36.750564,
+        "longitude": 174.726254,
+        "direction": "Southbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/821.jpg",
+        "description": "South along Nthn Mwy from Constellation Dr",
+        "highway": "SH1",
+        "group": "SH1"
+      },
+      {
+        "id": 822,
+        "name": "SH1 Sunset Rd Overbridge",
+        "region": {
+          "id": 2,
+          "name": "Auckland"
+        },
+        "latitude": -36.753905,
+        "longitude": 174.728353,
+        "direction": "Southbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/822.jpg",
+        "description": "South along Nthn Mwy from Sunset Rd",
+        "highway": "SH1",
+        "group": "SH1"
+      },
+      {
+        "id": 824,
+        "name": "SH1 Puhoi Viaduct",
+        "region": {
+          "id": 2,
+          "name": "Auckland"
+        },
+        "latitude": -36.51967,
+        "longitude": 174.67121,
+        "direction": "Northbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/824.jpg",
+        "description": "North along SH1 towards Puhoi Viaduct",
+        "highway": "SH1",
+        "group": "SH1"
+      },
+      {
+        "id": 825,
+        "name": "SH1 Johnstones Hill Tunnels",
+        "region": {
+          "id": 2,
+          "name": "Auckland"
+        },
+        "latitude": -36.530387,
+        "longitude": 174.676896,
+        "direction": "Southbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/825.jpg",
+        "description": "South along SH1 towards Tunnels",
+        "highway": "SH1",
+        "group": "SH1"
+      },
+      {
+        "id": 826,
+        "name": "SH1 Puhoi On-ramp",
+        "region": {
+          "id": 2,
+          "name": "Auckland"
+        },
+        "latitude": -36.5187,
+        "longitude": 174.671,
+        "direction": "Southbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/826.jpg",
+        "description": "South along Puhoi on-ramp to SH1",
+        "highway": "SH1",
+        "group": "SH1"
+      },
+      {
+        "id": 827,
+        "name": "SH1 Pukerito Roundabout",
+        "region": {
+          "id": 2,
+          "name": "Auckland"
+        },
+        "latitude": -36.389353,
+        "longitude": 174.641729,
+        "direction": "Northbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/827.jpg",
+        "description": "North along SH1 towards Pukerito Rbt",
+        "highway": "SH1",
+        "group": "SH1"
+      },
+      {
+        "id": 697,
+        "name": "SH16 Rosebank Rd",
+        "region": {
+          "id": 2,
+          "name": "Auckland"
+        },
+        "latitude": -36.870049,
+        "longitude": 174.673614,
+        "direction": "Southbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/697.jpg",
+        "description": "South along Nth Wstn Mwy from Rosebank Rd",
+        "highway": "SH16",
+        "group": "SH16"
+      },
+      {
+        "id": 686,
+        "name": "SH16/20 Interchange North",
+        "region": {
+          "id": 2,
+          "name": "Auckland"
+        },
+        "latitude": -36.871594,
+        "longitude": 174.699344,
+        "direction": "Northbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/686.jpg",
+        "description": "North along the Nth Wstn Mwy Causeway ",
+        "highway": "SH16",
+        "group": "SH16"
+      },
+      {
+        "id": 687,
+        "name": "SH16 Patiki Rd",
+        "region": {
+          "id": 2,
+          "name": "Auckland"
+        },
+        "latitude": -36.865869,
+        "longitude": 174.666243,
+        "direction": "Northbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/687.jpg",
+        "description": "North along Nth Wstn Mwy from Patiki Rd",
+        "highway": "SH16",
+        "group": "SH16"
+      },
+      {
+        "id": 688,
+        "name": "SH16 Causeway",
+        "region": {
+          "id": 2,
+          "name": "Auckland"
+        },
+        "latitude": -36.872107,
+        "longitude": 174.689738,
+        "direction": "Northbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/688.jpg",
+        "description": "North along the Nth Wstn Mwy Causeway",
+        "highway": "SH16",
+        "group": "SH16"
+      },
+      {
+        "id": 689,
+        "name": "SH16 Whau River",
+        "region": {
+          "id": 2,
+          "name": "Auckland"
+        },
+        "latitude": -36.860564,
+        "longitude": 174.6609,
+        "direction": "Southbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/689.jpg",
+        "description": "South along Nth Wstn Mwy towards Patiki Rd ",
+        "highway": "SH16",
+        "group": "SH16"
+      },
+      {
+        "id": 270,
+        "name": "SH16/SH18 Interchange South",
+        "region": {
+          "id": 2,
+          "name": "Auckland"
+        },
+        "latitude": -36.819,
+        "longitude": 174.614,
+        "direction": "Southbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/270.jpg",
+        "description": "South along Nth Wstn Mwy from Hobsonville Rd",
+        "highway": "SH16",
+        "group": "SH16-North-Western"
+      },
+      {
+        "id": 271,
+        "name": "SH16/SH18 Interchange North",
+        "region": {
+          "id": 2,
+          "name": "Auckland"
+        },
+        "latitude": -36.813,
+        "longitude": 174.612,
+        "direction": "Northbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/271.jpg",
+        "description": "North along Nth Wstn Mwy towards Kumeu",
+        "highway": "SH16",
+        "group": "SH16-North-Western"
+      },
+      {
+        "id": 130,
+        "name": "SH16 Bond St Overbridge",
+        "region": {
+          "id": 2,
+          "name": "Auckland"
+        },
+        "latitude": -36.869,
+        "longitude": 174.746,
+        "direction": "Westbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/130.jpg",
+        "description": "West along Nth Wstn Mwy from Bond St",
+        "highway": "SH16",
+        "group": "SH16-North-Western"
+      },
+      {
+        "id": 140,
+        "name": "SH16/20 Interchange East ",
+        "region": {
+          "id": 2,
+          "name": "Auckland"
+        },
+        "latitude": -36.872,
+        "longitude": 174.706,
+        "direction": "Eastbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/140.jpg",
+        "description": "East along Nth Wstn Mwy from Gt North Rd",
+        "highway": "SH16",
+        "group": "SH16-North-Western"
+      },
+      {
+        "id": 150,
+        "name": "SH16 Te Atatu Rd",
+        "region": {
+          "id": 2,
+          "name": "Auckland"
+        },
+        "latitude": -36.858,
+        "longitude": 174.653,
+        "direction": "Southbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/150.jpg",
+        "description": "South along Nth Wstn Mwy from Te Atatu Rd",
+        "highway": "SH16",
+        "group": "SH16-North-Western"
+      },
+      {
+        "id": 160,
+        "name": "SH16 Lincoln Rd South",
+        "region": {
+          "id": 2,
+          "name": "Auckland"
+        },
+        "latitude": -36.849,
+        "longitude": 174.632,
+        "direction": "Southbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/160.jpg",
+        "description": "South along Nth Wstn Mwy from Lincoln Rd",
+        "highway": "SH16",
+        "group": "SH16-North-Western"
+      },
+      {
+        "id": 170,
+        "name": "SH16 Lincoln Rd North",
+        "region": {
+          "id": 2,
+          "name": "Auckland"
+        },
+        "latitude": -36.847,
+        "longitude": 174.63,
+        "direction": "Northbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/170.jpg",
+        "description": "North along Nth Wstn Mwy from Lincoln Rd",
+        "highway": "SH16",
+        "group": "SH16-North-Western"
+      },
+      {
+        "id": 823,
+        "name": "SH18 Unsworth Heights",
+        "region": {
+          "id": 2,
+          "name": "Auckland"
+        },
+        "latitude": -36.753768,
+        "longitude": 174.709771,
+        "direction": "Eastbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/823.jpg",
+        "description": "East along Upper Hbr Mwy from Unsworth Heights",
+        "highway": "SH18",
+        "group": "SH18"
+      },
+      {
+        "id": 815,
+        "name": "SH1/SH18 Interchange",
+        "region": {
+          "id": 2,
+          "name": "Auckland"
+        },
+        "latitude": -36.750359,
+        "longitude": 174.722521,
+        "direction": "Westbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/815.jpg",
+        "description": "West along SH18 towards Paul Matthews Rd",
+        "highway": "SH18",
+        "group": "SH18"
+      },
+      {
+        "id": 171,
+        "name": "SH18 Tauhinu Rd Overbridge",
+        "region": {
+          "id": 2,
+          "name": "Auckland"
+        },
+        "latitude": -36.782,
+        "longitude": 174.678,
+        "direction": "Westbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/171.jpg",
+        "description": "West along Upper Hbr Mwy from Tauhinu Rd",
+        "highway": "SH18",
+        "group": "SH18-Upper-Harbour"
+      },
+      {
+        "id": 172,
+        "name": "SH18 Albany Hwy",
+        "region": {
+          "id": 2,
+          "name": "Auckland"
+        },
+        "latitude": -36.757,
+        "longitude": 174.703,
+        "direction": "Eastbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/172.jpg",
+        "description": "East along Upper Hbr Mwy from Albany Hwy",
+        "highway": "SH18",
+        "group": "SH18-Upper-Harbour"
+      },
+      {
+        "id": 173,
+        "name": "SH18 Greenhithe West",
+        "region": {
+          "id": 2,
+          "name": "Auckland"
+        },
+        "latitude": -36.778,
+        "longitude": 174.681,
+        "direction": "Westbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/173.jpg",
+        "description": "West along Upper Hbr Mwy towards Tauhinu Rd Overbridge",
+        "highway": "SH18",
+        "group": "SH18-Upper-Harbour"
+      },
+      {
+        "id": 174,
+        "name": "SH18 Paul Matthews Rd",
+        "region": {
+          "id": 2,
+          "name": "Auckland"
+        },
+        "latitude": -36.753,
+        "longitude": 174.714,
+        "direction": "Eastbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/174.jpg",
+        "description": "East along Upper Hbr Mwy towards Paul Matthews Rd",
+        "highway": "SH18",
+        "group": "SH18-Upper-Harbour"
+      },
+      {
+        "id": 175,
+        "name": "SH18 Greenhithe Rd",
+        "region": {
+          "id": 2,
+          "name": "Auckland"
+        },
+        "latitude": -36.771,
+        "longitude": 174.686,
+        "direction": "Eastbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/175.jpg",
+        "description": "East along Upper Hbr Mwy from Greenhithe Rd",
+        "highway": "SH18",
+        "group": "SH18-Upper-Harbour"
+      },
+      {
+        "id": 176,
+        "name": "SH18 Schnapper Rock",
+        "region": {
+          "id": 2,
+          "name": "Auckland"
+        },
+        "latitude": -36.765,
+        "longitude": 174.691,
+        "direction": "Eastbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/176.jpg",
+        "description": "East along Upper Hbr Mwy from Schnapper Rock",
+        "highway": "SH18",
+        "group": "SH18-Upper-Harbour"
+      },
+      {
+        "id": 177,
+        "name": "SH18 Upper Harbour Bridge",
+        "region": {
+          "id": 2,
+          "name": "Auckland"
+        },
+        "latitude": -36.786,
+        "longitude": 174.662,
+        "direction": "Eastbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/177.jpg",
+        "description": "East along Upper Hbr Mwy towards Upper Hbr Bridge",
+        "highway": "SH18",
+        "group": "SH18-Upper-Harbour"
+      },
+      {
+        "id": 178,
+        "name": "SH18 Cuthill",
+        "region": {
+          "id": 2,
+          "name": "Auckland"
+        },
+        "latitude": -36.763,
+        "longitude": 174.7,
+        "direction": "Westbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/178.jpg",
+        "description": "West along Upper Hbr Mwy from Cuthill",
+        "highway": "SH18",
+        "group": "SH18-Upper-Harbour"
+      },
+      {
+        "id": 70,
+        "name": "SH18 Squadron Dr",
+        "region": {
+          "id": 2,
+          "name": "Auckland"
+        },
+        "latitude": -36.791,
+        "longitude": 174.655,
+        "direction": "Eastbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/70.jpg",
+        "description": "East along Upper Hbr Mwy from Squadron Dr",
+        "highway": "SH18",
+        "group": "SH18-Upper-Harbour"
+      },
+      {
+        "id": 221,
+        "name": "SH18 Trig Rd",
+        "region": {
+          "id": 2,
+          "name": "Auckland"
+        },
+        "latitude": -36.808,
+        "longitude": 174.621,
+        "direction": "Westbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/221.jpg",
+        "description": "West along Upper Hbr Mwy from Trig Rd",
+        "highway": "SH18",
+        "group": "SH18-Upper-Harbour"
+      },
+      {
+        "id": 222,
+        "name": "SH18 Waiahora Creek",
+        "region": {
+          "id": 2,
+          "name": "Auckland"
+        },
+        "latitude": -36.805,
+        "longitude": 174.628,
+        "direction": "Westbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/222.jpg",
+        "description": "West along Upper Hbr Mwy towards Trig Rd",
+        "highway": "SH18",
+        "group": "SH18-Upper-Harbour"
+      },
+      {
+        "id": 223,
+        "name": "SH18 Brigham Creek Interchange",
+        "region": {
+          "id": 2,
+          "name": "Auckland"
+        },
+        "latitude": -36.8,
+        "longitude": 174.638,
+        "direction": "Westbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/223.jpg",
+        "description": "West along Brigham Creek Rd towards Whenuapai",
+        "highway": "SH18",
+        "group": "SH18-Upper-Harbour"
+      },
+      {
+        "id": 224,
+        "name": "SH18 Hobsonville",
+        "region": {
+          "id": 2,
+          "name": "Auckland"
+        },
+        "latitude": -36.796,
+        "longitude": 174.645,
+        "direction": "Westbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/224.jpg",
+        "description": "West along Upper Hbr Mwy towards Brigham Creek Rd",
+        "highway": "SH18",
+        "group": "SH18-Upper-Harbour"
+      },
+      {
+        "id": 10,
+        "name": "SH1 Greville Rd",
+        "region": {
+          "id": 2,
+          "name": "Auckland"
+        },
+        "latitude": -36.735,
+        "longitude": 174.717,
+        "direction": "Southbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/10.jpg",
+        "description": "South along Nthn Mwy from Greville Rd",
+        "highway": "SH1",
+        "group": "SH1-Northern"
+      },
+      {
+        "id": 20,
+        "name": "SH1 Tristram Ave",
+        "region": {
+          "id": 2,
+          "name": "Auckland"
+        },
+        "latitude": -36.771763,
+        "longitude": 174.742792,
+        "direction": "Southbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/20.jpg",
+        "description": "South along Nthn Mwy from Tristram Ave",
+        "highway": "SH1",
+        "group": "SH1-Northern"
+      },
+      {
+        "id": 30,
+        "name": "SH1 Northcote Rd",
+        "region": {
+          "id": 2,
+          "name": "Auckland"
+        },
+        "latitude": -36.789,
+        "longitude": 174.753,
+        "direction": "Northbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/30.jpg",
+        "description": "North along Nthn Mwy from Northcote Rd",
+        "highway": "SH1",
+        "group": "SH1-Northern"
+      },
+      {
+        "id": 40,
+        "name": "SH1 Esmonde Rd",
+        "region": {
+          "id": 2,
+          "name": "Auckland"
+        },
+        "latitude": -36.799,
+        "longitude": 174.762,
+        "direction": "Southbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/40.jpg",
+        "description": "South along Nthn Mwy from Esmonde Rd",
+        "highway": "SH1",
+        "group": "SH1-Northern"
+      },
+      {
+        "id": 50,
+        "name": "SH1 Onewa Rd",
+        "region": {
+          "id": 2,
+          "name": "Auckland"
+        },
+        "latitude": -36.812,
+        "longitude": 174.754,
+        "direction": "Southbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/50.jpg",
+        "description": "South along Nthn Mwy from Onewa Rd",
+        "highway": "SH1",
+        "group": "SH1-Northern"
+      },
+      {
+        "id": 598,
+        "name": "SH1 Dairy Flat",
+        "region": {
+          "id": 2,
+          "name": "Auckland"
+        },
+        "latitude": -36.658354,
+        "longitude": 174.666336,
+        "direction": "Southbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/598.jpg",
+        "description": "South along Nthn Mwy from Dairy Flat Service Centre",
+        "highway": "SH1",
+        "group": "SH1-Northern"
+      },
+      {
+        "id": 769,
+        "name": "SH1 Okura",
+        "region": {
+          "id": 2,
+          "name": "Auckland"
+        },
+        "latitude": -36.669183,
+        "longitude": 174.68074,
+        "direction": "Southbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/769.jpg",
+        "description": "South along Nthn Mwy in Okura area",
+        "highway": "SH1",
+        "group": "SH1-Northern"
+      },
+      {
+        "id": 651,
+        "name": "SH1 Millwater",
+        "region": {
+          "id": 2,
+          "name": "Auckland"
+        },
+        "latitude": -36.603273,
+        "longitude": 174.661741,
+        "direction": "Southbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/651.jpg",
+        "description": "South along Nthn Mwy from Wainui Rd",
+        "highway": "SH1",
+        "group": "SH1-Northern"
+      },
+      {
+        "id": 723,
+        "name": "SH1 Redvale",
+        "region": {
+          "id": 2,
+          "name": "Auckland"
+        },
+        "latitude": -36.685718,
+        "longitude": 174.701202,
+        "direction": "Southbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/723.jpg",
+        "description": "South along Nthn Mwy in Redvale area",
+        "highway": "SH1",
+        "group": "SH1-Southern"
+      },
+      {
+        "id": 797,
+        "name": "SH1 Hill Road",
+        "region": {
+          "id": 2,
+          "name": "Auckland"
+        },
+        "latitude": -37.014391,
+        "longitude": 174.907089,
+        "direction": "Northbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/797.jpg",
+        "description": "North along Sthn Mwy towards Manukau",
+        "highway": "SH1",
+        "group": "SH1-Southern"
+      },
+      {
+        "id": 798,
+        "name": "SH1 Takanini Interchange",
+        "region": {
+          "id": 2,
+          "name": "Auckland"
+        },
+        "latitude": -37.03626,
+        "longitude": 174.909648,
+        "direction": "Northbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/798.jpg",
+        "description": "North along Sthn Mwy and Takanini On-ramp",
+        "highway": "SH1",
+        "group": "SH1-Southern"
+      },
+      {
+        "id": 799,
+        "name": "SH1 Orams Rd",
+        "region": {
+          "id": 2,
+          "name": "Auckland"
+        },
+        "latitude": -37.009684,
+        "longitude": 174.903296,
+        "direction": "Northbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/799.jpg",
+        "description": "North along Sthn Mwy towards Orams Rd overbridge",
+        "highway": "SH1",
+        "group": "SH1-Southern"
+      },
+      {
+        "id": 610,
+        "name": "SH1 Bombay",
+        "region": {
+          "id": 2,
+          "name": "Auckland"
+        },
+        "latitude": -37.192844,
+        "longitude": 174.981959,
+        "direction": "Northbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/610.jpg",
+        "description": "North along Sthn Mwy from Mill Rd",
+        "highway": "SH1",
+        "group": "SH1-Southern"
+      },
+      {
+        "id": 611,
+        "name": "SH1 Nikau Rd",
+        "region": {
+          "id": 2,
+          "name": "Auckland"
+        },
+        "latitude": -37.214557,
+        "longitude": 175.0003,
+        "direction": "Southbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/611.jpg",
+        "description": "South along Waikato Exwy from Nikau Rd",
+        "highway": "SH1",
+        "group": "SH1-Southern"
+      },
+      {
+        "id": 612,
+        "name": "SH1/SH2 Interchange",
+        "region": {
+          "id": 2,
+          "name": "Auckland"
+        },
+        "latitude": -37.230209,
+        "longitude": 175.01569,
+        "direction": "Northbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/612.jpg",
+        "description": "North along Waikato Exwy from SH2 Interchange",
+        "highway": "SH1",
+        "group": "SH1-Southern"
+      },
+      {
+        "id": 613,
+        "name": "SH1 Ramarama",
+        "region": {
+          "id": 2,
+          "name": "Auckland"
+        },
+        "latitude": -37.143496,
+        "longitude": 174.969213,
+        "direction": "Northbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/613.jpg",
+        "description": "North along Sthn Mwy from Ararimu Rd",
+        "highway": "SH1",
+        "group": "SH1-Southern"
+      },
+      {
+        "id": 60,
+        "name": "SH1/SH16 Central Mwy Junction",
+        "region": {
+          "id": 2,
+          "name": "Auckland"
+        },
+        "latitude": -36.86,
+        "longitude": 174.757,
+        "direction": "Southbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/60.jpg",
+        "description": "South along Sthn Mwy at Nth Wstn Mwy link",
+        "highway": "SH1",
+        "group": "SH1-Southern"
+      },
+      {
+        "id": 212,
+        "name": "SH1/SH20 Interchange South",
+        "region": {
+          "id": 2,
+          "name": "Auckland"
+        },
+        "latitude": -36.997,
+        "longitude": 174.891,
+        "direction": "Southbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/212.jpg",
+        "description": "South along Sthn Mwy at Sth Wstn Mwy link",
+        "highway": "SH1",
+        "group": "SH1-Southern"
+      },
+      {
+        "id": 214,
+        "name": "SH1/SH20 Interchange North",
+        "region": {
+          "id": 2,
+          "name": "Auckland"
+        },
+        "latitude": -37,
+        "longitude": 174.892,
+        "direction": "Northbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/214.jpg",
+        "description": "North along Sthn Mwy at Sth Wstn Mwy link",
+        "highway": "SH1",
+        "group": "SH1-Southern"
+      },
+      {
+        "id": 225,
+        "name": "SH1 Market Rd",
+        "region": {
+          "id": 2,
+          "name": "Auckland"
+        },
+        "latitude": -36.878,
+        "longitude": 174.782,
+        "direction": "Southbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/225.jpg",
+        "description": "South along Sthn Mwy towards Market Rd",
+        "highway": "SH1",
+        "group": "SH1-Southern"
+      },
+      {
+        "id": 80,
+        "name": "SH1 Greenlane Interchange",
+        "region": {
+          "id": 2,
+          "name": "Auckland"
+        },
+        "latitude": -36.889,
+        "longitude": 174.796,
+        "direction": "Northbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/80.jpg",
+        "description": "North along Sthn Mwy from Greenlane Interchange",
+        "highway": "SH1",
+        "group": "SH1-Southern"
+      },
+      {
+        "id": 90,
+        "name": "SH1 South Eastern Hwy",
+        "region": {
+          "id": 2,
+          "name": "Auckland"
+        },
+        "latitude": -36.915,
+        "longitude": 174.826,
+        "direction": "Southbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/90.jpg",
+        "description": "South along Sthn Mwy towards South Eastern Hwy",
+        "highway": "SH1",
+        "group": "SH1-Southern"
+      },
+      {
+        "id": 100,
+        "name": "SH1 Redoubt Rd",
+        "region": {
+          "id": 2,
+          "name": "Auckland"
+        },
+        "latitude": -36.992,
+        "longitude": 174.888,
+        "direction": "Northbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/100.jpg",
+        "description": "North along Sthn Mwy from Redoubt Rd",
+        "highway": "SH1",
+        "group": "SH1-Southern"
+      },
+      {
+        "id": 110,
+        "name": "SH1 Bairds Rd Overbridge",
+        "region": {
+          "id": 2,
+          "name": "Auckland"
+        },
+        "latitude": -36.957,
+        "longitude": 174.861,
+        "direction": "Northbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/110.jpg",
+        "description": "North along Sthn Mwy from Bairds Rd",
+        "highway": "SH1",
+        "group": "SH1-Southern"
+      },
+      {
+        "id": 120,
+        "name": "SH1 Alfriston Rd Overbridge",
+        "region": {
+          "id": 2,
+          "name": "Auckland"
+        },
+        "latitude": -37.021,
+        "longitude": 174.91,
+        "direction": "Northbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/120.jpg",
+        "description": "North along Sthn Mwy towards Alfriston Rd",
+        "highway": "SH1",
+        "group": "SH1-Southern"
+      },
+      {
+        "id": 121,
+        "name": "SH1 Takanini",
+        "region": {
+          "id": 2,
+          "name": "Auckland"
+        },
+        "latitude": -37.028848,
+        "longitude": 174.910259,
+        "direction": "Southbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/121.jpg",
+        "description": "South along Sthn Mwy towards Takanini",
+        "highway": "SH1",
+        "group": "SH1-Southern"
+      },
+      {
+        "id": 122,
+        "name": "SH1 Walter Strevens Dr Overbridge",
+        "region": {
+          "id": 2,
+          "name": "Auckland"
+        },
+        "latitude": -37.044396,
+        "longitude": 174.913045,
+        "direction": "Southbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/122.jpg",
+        "description": "South along Sthn Mwy from Walter Strevens Dr",
+        "highway": "SH1",
+        "group": "SH1-Southern"
+      },
+      {
+        "id": 123,
+        "name": "SH1 Pahurehure Inlet",
+        "region": {
+          "id": 2,
+          "name": "Auckland"
+        },
+        "latitude": -37.054026,
+        "longitude": 174.919067,
+        "direction": "Southbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/123.jpg",
+        "description": "South along Sthn Mwy from Pahurehure Inlet",
+        "highway": "SH1",
+        "group": "SH1-Southern"
+      },
+      {
+        "id": 124,
+        "name": "SH1 Papakura",
+        "region": {
+          "id": 2,
+          "name": "Auckland"
+        },
+        "latitude": -37.061584,
+        "longitude": 174.924471,
+        "direction": "Southbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/124.jpg",
+        "description": "South along Sthn Mwy towards Papakura",
+        "highway": "SH1",
+        "group": "SH1-Southern"
+      },
+      {
+        "id": 125,
+        "name": "SH1 Park Estate Rd Overbridge",
+        "region": {
+          "id": 2,
+          "name": "Auckland"
+        },
+        "latitude": -37.085,
+        "longitude": 174.936,
+        "direction": "Southbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/125.jpg",
+        "description": "South along Sthn Mwy from Park Estate Rd",
+        "highway": "SH1",
+        "group": "SH1-Southern"
+      },
+      {
+        "id": 126,
+        "name": "SH1 Slippery Creek",
+        "region": {
+          "id": 2,
+          "name": "Auckland"
+        },
+        "latitude": -37.094,
+        "longitude": 174.944,
+        "direction": "Southbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/126.jpg",
+        "description": "South along Sthn Mwy towards Drury Interchange",
+        "highway": "SH1",
+        "group": "SH1-Southern"
+      },
+      {
+        "id": 667,
+        "name": "SH20 Owairaka ",
+        "region": {
+          "id": 2,
+          "name": "Auckland"
+        },
+        "latitude": -36.899797,
+        "longitude": 174.713633,
+        "direction": "Southbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/667.jpg",
+        "description": "South along Sth Wstn Mwy after Waterview Tunnel",
+        "highway": "SH20",
+        "group": "SH20"
+      },
+      {
+        "id": 668,
+        "name": "SH20 Te Whitinga Footbridge",
+        "region": {
+          "id": 2,
+          "name": "Auckland"
+        },
+        "latitude": -36.90074,
+        "longitude": 174.71701,
+        "direction": "Southbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/668.jpg",
+        "description": "South along Sth Wstn Mwy towards Richardson Rd",
+        "highway": "SH20",
+        "group": "SH20"
+      },
+      {
+        "id": 669,
+        "name": "SH20 Waterview ",
+        "region": {
+          "id": 2,
+          "name": "Auckland"
+        },
+        "latitude": -36.87504,
+        "longitude": 174.70381,
+        "direction": "Southbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/669.jpg",
+        "description": "South from Nth Wstn Mwy to the Waterview Tunnel",
+        "highway": "SH20",
+        "group": "SH20"
+      },
+      {
+        "id": 274,
+        "name": "SH20A George Bolt Mem Dr South",
+        "region": {
+          "id": 2,
+          "name": "Auckland"
+        },
+        "latitude": -36.982,
+        "longitude": 174.784,
+        "direction": "Northbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/274.jpg",
+        "description": "North along SH20A from airport at Montgomerie Rd",
+        "highway": "SH20A",
+        "group": "SH20A"
+      },
+      {
+        "id": 275,
+        "name": "SH20A George Bolt Mem Dr North",
+        "region": {
+          "id": 2,
+          "name": "Auckland"
+        },
+        "latitude": -36.973,
+        "longitude": 174.789,
+        "direction": "Northbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/275.jpg",
+        "description": "North along SH20A from airport at Kirkbride Rd",
+        "highway": "SH20A",
+        "group": "SH20A"
+      },
+      {
+        "id": 307,
+        "name": "SH20A Bader Dr Overbridge",
+        "region": {
+          "id": 2,
+          "name": "Auckland"
+        },
+        "latitude": -36.966298,
+        "longitude": 174.796059,
+        "direction": "Northbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/307.jpg",
+        "description": "North along SH20A towards Sth Wstn Mwy at Bader Dr",
+        "highway": "SH20A",
+        "group": "SH20A-South-Western"
+      },
+      {
+        "id": 272,
+        "name": "SH20B Prices Rd",
+        "region": {
+          "id": 2,
+          "name": "Auckland"
+        },
+        "latitude": -36.996,
+        "longitude": 174.835,
+        "direction": "Eastbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/272.jpg",
+        "description": "East along SH20B Puhinui Rd towards Sth Wstn Mwy",
+        "highway": "SH20B",
+        "group": "SH20B"
+      },
+      {
+        "id": 306,
+        "name": "SH20/20A Interchange ",
+        "region": {
+          "id": 2,
+          "name": "Auckland"
+        },
+        "latitude": -36.964,
+        "longitude": 174.8,
+        "direction": "Northbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/306.jpg",
+        "description": "North along Sth Wstn Mwy & SH20A airport link",
+        "highway": "SH20",
+        "group": "SH20-South-Western"
+      },
+      {
+        "id": 288,
+        "name": "SH20 Portage Rd South",
+        "region": {
+          "id": 2,
+          "name": "Auckland"
+        },
+        "latitude": -36.984608,
+        "longitude": 174.832329,
+        "direction": "Northbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/288.jpg",
+        "description": "North along Sth Wstn Mwy towards Portage Rd Overbridge",
+        "highway": "SH20",
+        "group": "SH20-South-Western"
+      },
+      {
+        "id": 289,
+        "name": "SH20 Portage Rd North",
+        "region": {
+          "id": 2,
+          "name": "Auckland"
+        },
+        "latitude": -36.98,
+        "longitude": 174.827,
+        "direction": "Northbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/289.jpg",
+        "description": "North along Sth Wstn Mwy towards Massey Rd",
+        "highway": "SH20",
+        "group": "SH20-South-Western"
+      },
+      {
+        "id": 290,
+        "name": "SH20 Massey Rd",
+        "region": {
+          "id": 2,
+          "name": "Auckland"
+        },
+        "latitude": -36.973,
+        "longitude": 174.817,
+        "direction": "Northbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/290.jpg",
+        "description": "North along Sth Wstn Mwy from Massey Rd",
+        "highway": "SH20",
+        "group": "SH20-South-Western"
+      },
+      {
+        "id": 619,
+        "name": "SH20 Bader Dr Overbridge",
+        "region": {
+          "id": 2,
+          "name": "Auckland"
+        },
+        "latitude": -36.967669,
+        "longitude": 174.806404,
+        "direction": "Northbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/619.jpg",
+        "description": "North along Sth Wstn Mwy from Bader Dr Overbridge",
+        "highway": "SH20",
+        "group": "SH20-SOUTH-WESTERN"
+      },
+      {
+        "id": 190,
+        "name": "SH20 Queenstown Rd",
+        "region": {
+          "id": 2,
+          "name": "Auckland"
+        },
+        "latitude": -36.921434017433,
+        "longitude": 174.767310105494,
+        "direction": "Eastbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/190.jpg",
+        "description": "East along Queenstown Rd from Sth Wstn Mwy",
+        "highway": "SH20",
+        "group": "SH20-South-Western"
+      },
+      {
+        "id": 191,
+        "name": "SH20 Hillsborough Rd",
+        "region": {
+          "id": 2,
+          "name": "Auckland"
+        },
+        "latitude": -36.917,
+        "longitude": 174.759,
+        "direction": "Southbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/191.jpg",
+        "description": "South along Sth Wstn Mwy from Hillsborough Rd",
+        "highway": "SH20",
+        "group": "SH20-South-Western"
+      },
+      {
+        "id": 192,
+        "name": "SH20 Hayr Rd Overbridge",
+        "region": {
+          "id": 2,
+          "name": "Auckland"
+        },
+        "latitude": -36.914,
+        "longitude": 174.75,
+        "direction": "Southbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/192.jpg",
+        "description": "South along Sth Wstn Mwy towards Hayr Rd Overbridge",
+        "highway": "SH20",
+        "group": "SH20-South-Western"
+      },
+      {
+        "id": 193,
+        "name": "SH20 Dominion Rd",
+        "region": {
+          "id": 2,
+          "name": "Auckland"
+        },
+        "latitude": -36.911,
+        "longitude": 174.74,
+        "direction": "Southbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/193.jpg",
+        "description": "South along Sth Wstn Mwy from Dominion Rd",
+        "highway": "SH20",
+        "group": "SH20-South-Western"
+      },
+      {
+        "id": 194,
+        "name": "SH20 Maioro St",
+        "region": {
+          "id": 2,
+          "name": "Auckland"
+        },
+        "latitude": -36.904128,
+        "longitude": 174.723118,
+        "direction": "Southbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/194.jpg",
+        "description": "South along Sth Wstn Mwy from Maioro St",
+        "highway": "SH20",
+        "group": "SH20-South-Western"
+      },
+      {
+        "id": 201,
+        "name": "SH20 Gloucester Park Rd",
+        "region": {
+          "id": 2,
+          "name": "Auckland"
+        },
+        "latitude": -36.928,
+        "longitude": 174.782,
+        "direction": "Northbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/201.jpg",
+        "description": "North along Sth Wstn Mwy from Gloucester Park Rd",
+        "highway": "SH20",
+        "group": "SH20-South-Western"
+      },
+      {
+        "id": 202,
+        "name": "SH20 Onehunga Wharf",
+        "region": {
+          "id": 2,
+          "name": "Auckland"
+        },
+        "latitude": -36.931,
+        "longitude": 174.786,
+        "direction": "Northbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/202.jpg",
+        "description": "North along Sth Wstn Mwy from Onehunga Wharf",
+        "highway": "SH20",
+        "group": "SH20-South-Western"
+      },
+      {
+        "id": 203,
+        "name": "SH20 Rimu Rd",
+        "region": {
+          "id": 2,
+          "name": "Auckland"
+        },
+        "latitude": -36.941,
+        "longitude": 174.79,
+        "direction": "Northbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/203.jpg",
+        "description": "North along Sth Wstn Mwy from Rimu Rd",
+        "highway": "SH20",
+        "group": "SH20-South-Western"
+      },
+      {
+        "id": 204,
+        "name": "SH20 Hastie Ave Footbridge",
+        "region": {
+          "id": 2,
+          "name": "Auckland"
+        },
+        "latitude": -36.945,
+        "longitude": 174.793,
+        "direction": "Northbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/204.jpg",
+        "description": "North along Sth Wstn Mwy from Hastie Ave Footbridge",
+        "highway": "SH20",
+        "group": "SH20-South-Western"
+      },
+      {
+        "id": 205,
+        "name": "SH20 Coronation Rd",
+        "region": {
+          "id": 2,
+          "name": "Auckland"
+        },
+        "latitude": -36.953,
+        "longitude": 174.792,
+        "direction": "Northbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/205.jpg",
+        "description": "Ramps for Sth Wstn Mwy at Coronation Rd",
+        "highway": "SH20",
+        "group": "SH20-South-Western"
+      },
+      {
+        "id": 206,
+        "name": "SH20 Puhinui Rd",
+        "region": {
+          "id": 2,
+          "name": "Auckland"
+        },
+        "latitude": -36.993,
+        "longitude": 174.843,
+        "direction": "Southbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/206.jpg",
+        "description": "South along Sth Wstn Mwy & SH20B airport offramp",
+        "highway": "SH20",
+        "group": "SH20-South-Western"
+      },
+      {
+        "id": 207,
+        "name": "SH20 Cavendish Dr",
+        "region": {
+          "id": 2,
+          "name": "Auckland"
+        },
+        "latitude": -36.998,
+        "longitude": 174.852,
+        "direction": "Southbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/207.jpg",
+        "description": "South along Sth Wstn Mwy from Cavendish Dr",
+        "highway": "SH20",
+        "group": "SH20-South-Western"
+      },
+      {
+        "id": 208,
+        "name": "SH20 Plunket Ave Overbridge",
+        "region": {
+          "id": 2,
+          "name": "Auckland"
+        },
+        "latitude": -36.998,
+        "longitude": 174.865,
+        "direction": "Northbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/208.jpg",
+        "description": "North along Sth Wstn Mwy towards Roscommon Rd",
+        "highway": "SH20",
+        "group": "SH20-South-Western"
+      },
+      {
+        "id": 209,
+        "name": "SH20 Lambie Dr",
+        "region": {
+          "id": 2,
+          "name": "Auckland"
+        },
+        "latitude": -36.996,
+        "longitude": 174.874,
+        "direction": "Southbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/209.jpg",
+        "description": "South along Sth Wstn Mwy from Lambie Dr",
+        "highway": "SH20",
+        "group": "SH20-South-Western"
+      },
+      {
+        "id": 210,
+        "name": "SH20 Barrowcliffe Pl Overbridge",
+        "region": {
+          "id": 2,
+          "name": "Auckland"
+        },
+        "latitude": -36.996,
+        "longitude": 174.881,
+        "direction": "Northbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/210.jpg",
+        "description": "North along Sth Wstn Mwy towards Wiri Station Rd",
+        "highway": "SH20",
+        "group": "SH20-South-Western"
+      },
+      {
+        "id": 211,
+        "name": "SH20 Gt South Rd",
+        "region": {
+          "id": 2,
+          "name": "Auckland"
+        },
+        "latitude": -36.996,
+        "longitude": 174.886,
+        "direction": "Northbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/211.jpg",
+        "description": "North along Sth Wstn Mwy from Gt South Rd",
+        "highway": "SH20",
+        "group": "SH20-South-Western"
+      },
+      {
+        "id": 643,
+        "name": "SH7/SH65 Springs Junction",
+        "region": {
+          "id": 12,
+          "name": "West Coast"
+        },
+        "latitude": -42.336047,
+        "longitude": 172.183175,
+        "direction": "Westbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/643.jpg",
+        "description": "West along SH7 to SH65 at Springs Junction",
+        "highway": "SH7",
+        "group": "NA"
+      },
+      {
+        "id": 663,
+        "name": "SH6 Punakaiki",
+        "region": {
+          "id": 12,
+          "name": "West Coast"
+        },
+        "latitude": -42.114842,
+        "longitude": 171.330009,
+        "direction": "Southbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/663.jpg",
+        "description": "South along SH6 at Punakaiki Pancake Rocks",
+        "highway": "SH6",
+        "group": "SH6"
+      },
+      {
+        "id": 728,
+        "name": "SH1 Ashbury North",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -44.381376,
+        "longitude": 171.238707,
+        "direction": "Southbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/728.jpg",
+        "description": "South along Evans St from Newman St",
+        "highway": "SH1",
+        "group": "NA"
+      },
+      {
+        "id": 729,
+        "name": "SH1 Ashbury South",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -44.384087,
+        "longitude": 171.238644,
+        "direction": "Northbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/729.jpg",
+        "description": "North along Evans St from Grasmere St",
+        "highway": "SH1",
+        "group": "NA"
+      },
+      {
+        "id": 816,
+        "name": "SH73 West Melton West",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.52397,
+        "longitude": 172.369896,
+        "direction": "Westbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/816.jpg",
+        "description": "West along West Coast Rd at Weedons Ross Junction",
+        "highway": "SH73",
+        "group": "NA"
+      },
+      {
+        "id": 817,
+        "name": "SH73 West Melton East",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.52407,
+        "longitude": 172.369776,
+        "direction": "Eastbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/817.jpg",
+        "description": "East along West Coast Rd at Weedons Ross Junction",
+        "highway": "SH73",
+        "group": "NA"
+      },
+      {
+        "id": 597,
+        "name": "SH1 Rolleston",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.587996,
+        "longitude": 172.385782,
+        "direction": "Southbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/597.jpg",
+        "description": "South along Main South Rd from Hoskyns Rd",
+        "highway": "SH1",
+        "group": "NA"
+      },
+      {
+        "id": 617,
+        "name": "Southbrook North",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.32437,
+        "longitude": 172.59879,
+        "direction": "Northbound",
+        "offline": true,
+        "underMaintenance": false,
+        "imageUrl": "/camera/617.jpg",
+        "description": "North along Southbrook Rd from Southbrook Retail Centre",
+        "highway": "SH71",
+        "group": "NA"
+      },
+      {
+        "id": 602,
+        "name": "Southbrook South",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.324434,
+        "longitude": 172.598367,
+        "direction": "Southbound",
+        "offline": true,
+        "underMaintenance": false,
+        "imageUrl": "/camera/602.jpg",
+        "description": "South along Southbrook Rd from Southbrook Retail Centre",
+        "highway": "SH71",
+        "group": "NA"
+      },
+      {
+        "id": 628,
+        "name": "SH1 Rakaia Bridge North",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.73792,
+        "longitude": 172.04519,
+        "direction": "Southbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/628.jpg",
+        "description": "South along Rakaia Bridge on SH1",
+        "highway": "SH1",
+        "group": "NA"
+      },
+      {
+        "id": 629,
+        "name": "SH1 Rakaia Bridge South",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.74967,
+        "longitude": 172.03069,
+        "direction": "Northbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/629.jpg",
+        "description": "North along Rakaia Bridge on SH1",
+        "highway": "SH1",
+        "group": "NA"
+      },
+      {
+        "id": 631,
+        "name": "SH1 Rakaia",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.74988,
+        "longitude": 172.03104,
+        "direction": "Southbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/631.jpg",
+        "description": "South along SH1 towards Rakaia from Rakaia Bridge",
+        "highway": "SH1",
+        "group": "NA"
+      },
+      {
+        "id": 641,
+        "name": "SH1/SH7 Waipara Junction",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.06677,
+        "longitude": 172.757568,
+        "direction": "Westbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/641.jpg",
+        "description": "West towards SH7 at SH1 Waipara Junction",
+        "highway": "SH1",
+        "group": "NA"
+      },
+      {
+        "id": 310,
+        "name": "Rangiora North",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.303137,
+        "longitude": 172.596572,
+        "direction": "Northbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/310.jpg",
+        "description": "North along Ashley St from High St",
+        "highway": "ART",
+        "group": "NA"
+      },
+      {
+        "id": 311,
+        "name": "Rangiora South",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.303257,
+        "longitude": 172.596695,
+        "direction": "Southbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/311.jpg",
+        "description": "South along Ivory St from High St",
+        "highway": "ART",
+        "group": "NA"
+      },
+      {
+        "id": 803,
+        "name": "SH1 Walnut Ave",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.898055,
+        "longitude": 171.756387,
+        "direction": "Southbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/803.jpg",
+        "description": "South along SH1 from Walnut Ave",
+        "highway": "SH1",
+        "group": "SH1"
+      },
+      {
+        "id": 838,
+        "name": "SH1 CNM at Kaiapoi Bridge",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.37841650568279,
+        "longitude": 172.64506130260898,
+        "direction": "Northbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/838.jpg",
+        "description": "North along Northern Motorway looking over Kaiapoi Bridge",
+        "highway": "SH1",
+        "group": "SH1"
+      },
+      {
+        "id": 839,
+        "name": "SH1 at Sandhill Rd",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.33922855813841,
+        "longitude": 172.66686970006472,
+        "direction": "Northbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/839.jpg",
+        "description": "North along SH1 from Sandhill Rd",
+        "highway": "SH1",
+        "group": "SH1"
+      },
+      {
+        "id": 665,
+        "name": "SH73 Arthurs Pass",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -42.936995,
+        "longitude": 171.560586,
+        "direction": "Eastbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/665.jpg",
+        "description": "South along SH73 in Arthurs Pass",
+        "highway": "SH73",
+        "group": "SH73"
+      },
+      {
+        "id": 834,
+        "name": "SH76 Aidanfield Dr",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.559458,
+        "longitude": 172.564956,
+        "direction": "Eastbound",
+        "offline": true,
+        "underMaintenance": false,
+        "imageUrl": "/camera/834.jpg",
+        "description": "East along Sthn Mwy from Aidanfield Dr Overbridge",
+        "highway": "SH76",
+        "group": "SH76"
+      },
+      {
+        "id": 234,
+        "name": "SH1 Waiouru",
+        "region": {
+          "id": 8,
+          "name": "Manawatu-Whanganui"
+        },
+        "latitude": -39.488,
+        "longitude": 175.67,
+        "direction": "Northbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/234.jpg",
+        "description": "North along SH1 towards Waiouru",
+        "highway": "SH1",
+        "group": "SH1"
+      },
+      {
+        "id": 596,
+        "name": "SH73 Curletts Rd",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.535802,
+        "longitude": 172.567811,
+        "direction": "Northbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/596.jpg",
+        "description": "North along Curletts Rd from Vicki St",
+        "highway": "SH73",
+        "group": "NA"
+      },
+      {
+        "id": 309,
+        "name": "SH76 Barrington St",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.547834,
+        "longitude": 172.609956,
+        "direction": "Northbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/309.jpg",
+        "description": "North along Barrington St from Sthn Mwy",
+        "highway": "SH76",
+        "group": "NA"
+      },
+      {
+        "id": 599,
+        "name": "Sockburn Roundabout West",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.539327,
+        "longitude": 172.553415,
+        "direction": "Westbound",
+        "offline": true,
+        "underMaintenance": false,
+        "imageUrl": "/camera/599.jpg",
+        "description": "West along Main South Rd from Sockburn Roundabout",
+        "highway": "ART",
+        "group": "NA"
+      },
+      {
+        "id": 600,
+        "name": "Sockburn Roundabout East",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.539324,
+        "longitude": 172.553568,
+        "direction": "Eastbound",
+        "offline": true,
+        "underMaintenance": false,
+        "imageUrl": "/camera/600.jpg",
+        "description": "East towards Main South Rd and Blenheim Rd from Sockburn Roundabout",
+        "highway": "ART",
+        "group": "NA"
+      },
+      {
+        "id": 601,
+        "name": "Redcliffs",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.562064,
+        "longitude": 172.739184,
+        "direction": "Westbound",
+        "offline": true,
+        "underMaintenance": false,
+        "imageUrl": "/camera/601.jpg",
+        "description": "West along Main Rd from Augusta St",
+        "highway": "ART",
+        "group": "NA"
+      },
+      {
+        "id": 286,
+        "name": "SH76 Ensors Rd",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.549,
+        "longitude": 172.66,
+        "direction": "Northbound",
+        "offline": true,
+        "underMaintenance": false,
+        "imageUrl": "/camera/286.jpg",
+        "description": "North along Ensors Rd from Brougham St",
+        "highway": "SH76",
+        "group": "NA"
+      },
+      {
+        "id": 287,
+        "name": "Marshland Rd / Lake Terrace Rd",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.495,
+        "longitude": 172.661,
+        "direction": "Northbound",
+        "offline": true,
+        "underMaintenance": false,
+        "imageUrl": "/camera/287.jpg",
+        "description": "North along Marshland Rd from Lake Tce Rd",
+        "highway": "ART",
+        "group": "NA"
+      },
+      {
+        "id": 291,
+        "name": "SH1 Waterloo Rd",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.538,
+        "longitude": 172.528,
+        "direction": "Southbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/291.jpg",
+        "description": "South along Carmen Rd from Waterloo Rd",
+        "highway": "SH1",
+        "group": "NA"
+      },
+      {
+        "id": 292,
+        "name": "SH1 Dickeys Rd North",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.438,
+        "longitude": 172.636,
+        "direction": "Northbound",
+        "offline": true,
+        "underMaintenance": false,
+        "imageUrl": "/camera/292.jpg",
+        "description": "North along Main North Rd from Dickeys Rd",
+        "highway": "ART",
+        "group": "NA"
+      },
+      {
+        "id": 293,
+        "name": "SH1 Dickeys Rd South",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.438,
+        "longitude": 172.638,
+        "direction": "Southbound",
+        "offline": true,
+        "underMaintenance": false,
+        "imageUrl": "/camera/293.jpg",
+        "description": "South along Main North Rd from Dickeys Rd",
+        "highway": "ART",
+        "group": "NA"
+      },
+      {
+        "id": 294,
+        "name": "SH75 Sparks Rd",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.585527,
+        "longitude": 172.570879,
+        "direction": "Northbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/294.jpg",
+        "description": "North along Halswell Rd from Sparks Rd",
+        "highway": "SH75",
+        "group": "NA"
+      },
+      {
+        "id": 295,
+        "name": "SH76 Antigua St",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.547486,
+        "longitude": 172.627955,
+        "direction": "Eastbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/295.jpg",
+        "description": "East along Brougham St from Antigua St",
+        "highway": "SH76",
+        "group": "NA"
+      },
+      {
+        "id": 296,
+        "name": "Marshland Rd / Prestons Rd North",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.474,
+        "longitude": 172.659,
+        "direction": "Northbound",
+        "offline": true,
+        "underMaintenance": false,
+        "imageUrl": "/camera/296.jpg",
+        "description": "North along Marshland Rd from Prestons Rd",
+        "highway": "ART",
+        "group": "NA"
+      },
+      {
+        "id": 297,
+        "name": "Marshland Rd / Prestons Rd South",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.474,
+        "longitude": 172.66,
+        "direction": "Southbound",
+        "offline": true,
+        "underMaintenance": false,
+        "imageUrl": "/camera/297.jpg",
+        "description": "South along Marshland Rd from Prestons Rd",
+        "highway": "ART",
+        "group": "NA"
+      },
+      {
+        "id": 300,
+        "name": "SH76 Garlands Rd",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.555568,
+        "longitude": 172.67043,
+        "direction": "Westbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/300.jpg",
+        "description": "West along Brougham St from Garlands Rd",
+        "highway": "SH76",
+        "group": "NA"
+      },
+      {
+        "id": 301,
+        "name": "SH74A Ferry Rd",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.551595,
+        "longitude": 172.686952,
+        "direction": "Eastbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/301.jpg",
+        "description": "East along Ferry Rd from Rutherford St",
+        "highway": "SH74A",
+        "group": "NA"
+      },
+      {
+        "id": 302,
+        "name": "SH76 Waltham Rd",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.547544,
+        "longitude": 172.646563,
+        "direction": "Northbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/302.jpg",
+        "description": "North along Waltham Rd from Brougham St",
+        "highway": "SH76",
+        "group": "NA"
+      },
+      {
+        "id": 303,
+        "name": "SH76 Selwyn St",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.547289,
+        "longitude": 172.621704,
+        "direction": "Eastbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/303.jpg",
+        "description": "East along Brougham St from Selwyn St",
+        "highway": "SH76",
+        "group": "NA"
+      },
+      {
+        "id": 304,
+        "name": "SH74 Styx Mill Bridge North",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.468,
+        "longitude": 172.617,
+        "direction": "Northbound",
+        "offline": true,
+        "underMaintenance": false,
+        "imageUrl": "/camera/304.jpg",
+        "description": "North along Main North Rd from Styx Mill Bridge",
+        "highway": "SH74M",
+        "group": "NA"
+      },
+      {
+        "id": 305,
+        "name": "SH74 Styx Mill Bridge South",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.468176,
+        "longitude": 172.619,
+        "direction": "Southbound",
+        "offline": true,
+        "underMaintenance": false,
+        "imageUrl": "/camera/305.jpg",
+        "description": "South along Main North Rd from Styx Mill Bridge",
+        "highway": "SH74M",
+        "group": "NA"
+      },
+      {
+        "id": 614,
+        "name": "SH76 Awatea Rd",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.564445,
+        "longitude": 172.553731,
+        "direction": "Westbound",
+        "offline": true,
+        "underMaintenance": false,
+        "imageUrl": "/camera/614.jpg",
+        "description": "West along Sthn Mwy from Awatea Rd Overbridge",
+        "highway": "SH76",
+        "group": "NA"
+      },
+      {
+        "id": 618,
+        "name": "Riccarton Rd / Clyde Rd",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.530728,
+        "longitude": 172.586455,
+        "direction": "Eastbound",
+        "offline": true,
+        "underMaintenance": false,
+        "imageUrl": "/camera/618.jpg",
+        "description": "East along Riccarton Rd from Clyde Rd",
+        "highway": "ART",
+        "group": "NA"
+      },
+      {
+        "id": 624,
+        "name": "SH74 Tunnel Rd",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.55417,
+        "longitude": 172.69105,
+        "direction": "Southbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/624.jpg",
+        "description": "South along Tunnel Rd from Ferry Rd",
+        "highway": "SH74",
+        "group": "NA"
+      },
+      {
+        "id": 625,
+        "name": "SH76 Burlington St",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.54731,
+        "longitude": 172.64277,
+        "direction": "Southbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/625.jpg",
+        "description": "South along Burlington St from Brougham St",
+        "highway": "SH76",
+        "group": "NA"
+      },
+      {
+        "id": 698,
+        "name": "SH76 Lincoln Rd East",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.547979,
+        "longitude": 172.604354,
+        "direction": "Eastbound",
+        "offline": true,
+        "underMaintenance": false,
+        "imageUrl": "/camera/698.jpg",
+        "description": "East along Sthn Mwy from Lincoln Rd",
+        "highway": "SH76",
+        "group": "NA"
+      },
+      {
+        "id": 699,
+        "name": "SH76 Lincoln Rd West",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.547953,
+        "longitude": 172.604097,
+        "direction": "Westbound",
+        "offline": true,
+        "underMaintenance": false,
+        "imageUrl": "/camera/699.jpg",
+        "description": "West along Sthn Mwy from Lincoln Rd",
+        "highway": "SH76",
+        "group": "NA"
+      },
+      {
+        "id": 701,
+        "name": "SH1/SH73 Russley East",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.520493,
+        "longitude": 172.534303,
+        "direction": "Eastbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/701.jpg",
+        "description": "East along Yaldhurst Rd from Russley Rd",
+        "highway": "SH1",
+        "group": "NA"
+      },
+      {
+        "id": 702,
+        "name": "SH1 Clearwater Ave",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.457944,
+        "longitude": 172.596773,
+        "direction": "Northbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/702.jpg",
+        "description": "North along Johns Rd at Clearwater Ave roundabout",
+        "highway": "SH1",
+        "group": "NA"
+      },
+      {
+        "id": 703,
+        "name": "SH1 Gardiners Rd",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.458966,
+        "longitude": 172.590128,
+        "direction": "Northbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/703.jpg",
+        "description": "North along Johns Rd from Gardiners Rd",
+        "highway": "SH1",
+        "group": "NA"
+      },
+      {
+        "id": 704,
+        "name": "SH1 Wilkinsons Rd",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.464903,
+        "longitude": 172.582345,
+        "direction": "Northbound",
+        "offline": true,
+        "underMaintenance": true,
+        "imageUrl": "/camera/704.jpg",
+        "description": "North along Johns Rd from Wilkinsons Rd",
+        "highway": "SH1",
+        "group": "NA"
+      },
+      {
+        "id": 705,
+        "name": "SH1 WBB Groynes Dr North",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.449125,
+        "longitude": 172.611821,
+        "direction": "Northbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/705.jpg",
+        "description": "North along Western Belfast Bypass from Groynes Dr overpass",
+        "highway": "SH1",
+        "group": "NA"
+      },
+      {
+        "id": 706,
+        "name": "SH1 WBB Groynes Dr South",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.449229,
+        "longitude": 172.61162,
+        "direction": "Southbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/706.jpg",
+        "description": "South along Western Belfast Bypass to Groynes Dr overpass",
+        "highway": "SH1",
+        "group": "NA"
+      },
+      {
+        "id": 709,
+        "name": "SH1 Memorial Ave North",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.492518,
+        "longitude": 172.550329,
+        "direction": "Northbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/709.jpg",
+        "description": "North along the Russley Overbridge",
+        "highway": "SH1",
+        "group": "NA"
+      },
+      {
+        "id": 710,
+        "name": "SH1 Memorial Ave South",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.492761,
+        "longitude": 172.550215,
+        "direction": "Southbound",
+        "offline": true,
+        "underMaintenance": false,
+        "imageUrl": "/camera/710.jpg",
+        "description": "South along the Russley Overbridge",
+        "highway": "SH1",
+        "group": "NA"
+      },
+      {
+        "id": 711,
+        "name": "SH1 Syd Bradley Rd",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.501626,
+        "longitude": 172.545168,
+        "direction": "Northbound",
+        "offline": true,
+        "underMaintenance": false,
+        "imageUrl": "/camera/711.jpg",
+        "description": "North along Russley Rd from Syd Bradley Rd",
+        "highway": "SH1",
+        "group": "NA"
+      },
+      {
+        "id": 712,
+        "name": "SH1 Harewood Rd",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.478344,
+        "longitude": 172.556434,
+        "direction": "Southbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/712.jpg",
+        "description": "South along Russley Rd at Harewood Rd roundabout",
+        "highway": "SH1",
+        "group": "NA"
+      },
+      {
+        "id": 644,
+        "name": "SH73 Avonhead Rd",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.527555,
+        "longitude": 172.558273,
+        "direction": "Eastbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/644.jpg",
+        "description": "East along Yaldhurst Rd from Avonhead Rd",
+        "highway": "SH73",
+        "group": "NA"
+      },
+      {
+        "id": 645,
+        "name": "SH73  Lunns Rd",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.544327,
+        "longitude": 172.572839,
+        "direction": "Southbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/645.jpg",
+        "description": "South along Curletts Rd from Lunns Rd",
+        "highway": "SH73",
+        "group": "NA"
+      },
+      {
+        "id": 690,
+        "name": "SH76 Durham St South",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.547588,
+        "longitude": 172.633567,
+        "direction": "Eastbound",
+        "offline": true,
+        "underMaintenance": false,
+        "imageUrl": "/camera/690.jpg",
+        "description": "East along Brougham St from Durham St Sth",
+        "highway": "SH76",
+        "group": "NA"
+      },
+      {
+        "id": 691,
+        "name": "SH1 Goulding Ave",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.543692,
+        "longitude": 172.522902,
+        "direction": "Westbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/691.jpg",
+        "description": "West along Main South Rd from Goulding Ave",
+        "highway": "SH1",
+        "group": "NA"
+      },
+      {
+        "id": 693,
+        "name": "Blenheim Rd / Wharenui Rd",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.538132,
+        "longitude": 172.587343,
+        "direction": "Westbound",
+        "offline": true,
+        "underMaintenance": false,
+        "imageUrl": "/camera/693.jpg",
+        "description": "West along Blenheim Rd from Wharenui Rd",
+        "highway": "ART",
+        "group": "NA"
+      },
+      {
+        "id": 694,
+        "name": "SH1 Halswell Junction Rd",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.545891,
+        "longitude": 172.507707,
+        "direction": "Westbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/694.jpg",
+        "description": "West along Main South Rd from Halswell Junction Rd",
+        "highway": "SH1",
+        "group": "NA"
+      },
+      {
+        "id": 695,
+        "name": "SH1 Pound Rd North",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.548874,
+        "longitude": 172.491634,
+        "direction": "Northbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/695.jpg",
+        "description": "North along Main North Rd from Pound Rd",
+        "highway": "SH1",
+        "group": "NA"
+      },
+      {
+        "id": 696,
+        "name": "SH1 Pound Rd South",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.548975,
+        "longitude": 172.491297,
+        "direction": "Southbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/696.jpg",
+        "description": "South along Main North Rd from Pound Rd",
+        "highway": "SH1",
+        "group": "NA"
+      },
+      {
+        "id": 671,
+        "name": "SH74 Innes Rd Roundabout",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.490023,
+        "longitude": 172.654695,
+        "direction": "Northbound",
+        "offline": true,
+        "underMaintenance": false,
+        "imageUrl": "/camera/671.jpg",
+        "description": "North along Queen Elizabeth II Dr from Innes Rd roundabout",
+        "highway": "SH74",
+        "group": "NA"
+      },
+      {
+        "id": 672,
+        "name": "SH74 New Brighton Rd Roundabout",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.500042,
+        "longitude": 172.700719,
+        "direction": "Southbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/672.jpg",
+        "description": "South along ANZAC Dr from New Brighton Rd",
+        "highway": "SH74",
+        "group": "NA"
+      },
+      {
+        "id": 673,
+        "name": "SH74 Travis Rd Roundabout",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.493159,
+        "longitude": 172.701538,
+        "direction": "Northbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/673.jpg",
+        "description": "North along Travis Rd from Frosts Rd",
+        "highway": "SH74",
+        "group": "NA"
+      },
+      {
+        "id": 674,
+        "name": "SH74 Metro Pl",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.5353,
+        "longitude": 172.706061,
+        "direction": "Southbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/674.jpg",
+        "description": "South along Dyers Rd from Metro Pl",
+        "highway": "SH74",
+        "group": "NA"
+      },
+      {
+        "id": 675,
+        "name": "SH74A Rutherford St",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.556704,
+        "longitude": 172.681932,
+        "direction": "Westbound",
+        "offline": true,
+        "underMaintenance": false,
+        "imageUrl": "/camera/675.jpg",
+        "description": "West along Garlands Rd from Rutherford St",
+        "highway": "SH74A",
+        "group": "NA"
+      },
+      {
+        "id": 676,
+        "name": "SH74 Bridge St Roundabout",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.5253,
+        "longitude": 172.720372,
+        "direction": "Southbound",
+        "offline": true,
+        "underMaintenance": false,
+        "imageUrl": "/camera/676.jpg",
+        "description": "South along Dyers Rd from Bridge St roundabout",
+        "highway": "SH74",
+        "group": "NA"
+      },
+      {
+        "id": 678,
+        "name": "SH75 Nicholls Rd",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.579301,
+        "longitude": 172.566663,
+        "direction": "Northbound",
+        "offline": true,
+        "underMaintenance": false,
+        "imageUrl": "/camera/678.jpg",
+        "description": "North along Halswell Rd from Nicholls Rd",
+        "highway": "SH75",
+        "group": "NA"
+      },
+      {
+        "id": 679,
+        "name": "SH76 Wrights Rd East",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.547106,
+        "longitude": 172.597799,
+        "direction": "Eastbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/679.jpg",
+        "description": "East along Sthn Mwy from Wrights Rd",
+        "highway": "SH76",
+        "group": "NA"
+      },
+      {
+        "id": 680,
+        "name": "SH76 Wrights Rd West",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.547106,
+        "longitude": 172.597799,
+        "direction": "Westbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/680.jpg",
+        "description": "West along Sthn Mwy from Wrights Rd",
+        "highway": "SH76",
+        "group": "NA"
+      },
+      {
+        "id": 681,
+        "name": "Lincoln Rd / Nairn St South",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.548018,
+        "longitude": 172.604038,
+        "direction": "Southbound",
+        "offline": true,
+        "underMaintenance": false,
+        "imageUrl": "/camera/681.jpg",
+        "description": "South along Lincoln Rd from Nairn St",
+        "highway": "ART",
+        "group": "NA"
+      },
+      {
+        "id": 682,
+        "name": "Lincoln Rd / Nairn St North",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.548018,
+        "longitude": 172.604038,
+        "direction": "Northbound",
+        "offline": true,
+        "underMaintenance": false,
+        "imageUrl": "/camera/682.jpg",
+        "description": "North along Lincoln Rd from Nairn St",
+        "highway": "ART",
+        "group": "NA"
+      },
+      {
+        "id": 683,
+        "name": "SH1 Memorial Ave West",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.492364,
+        "longitude": 172.549602,
+        "direction": "Northbound",
+        "offline": true,
+        "underMaintenance": false,
+        "imageUrl": "/camera/683.jpg",
+        "description": "South along Russley Rd from Memorial Ave (Northbound traffic)",
+        "highway": "SH1",
+        "group": "NA"
+      },
+      {
+        "id": 684,
+        "name": "SH1 Memorial Ave",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.493365,
+        "longitude": 172.550462,
+        "direction": "Westbound",
+        "offline": true,
+        "underMaintenance": false,
+        "imageUrl": "/camera/684.jpg",
+        "description": "West along Memorial Ave towards Christchurch Airport",
+        "highway": "SH1",
+        "group": "NA"
+      },
+      {
+        "id": 685,
+        "name": "SH1 Memorial Ave East",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.493453,
+        "longitude": 172.550199,
+        "direction": "Southbound",
+        "offline": true,
+        "underMaintenance": false,
+        "imageUrl": "/camera/685.jpg",
+        "description": "South along Russley Rd from Memorial Ave",
+        "highway": "SH1",
+        "group": "NA"
+      },
+      {
+        "id": 777,
+        "name": "SH1 Chaneys Rd Off-ramp",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.423207,
+        "longitude": 172.649206,
+        "direction": "Southbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/777.jpg",
+        "description": "South along SH1 from Chaneys Off-ramp towards Northern Corridor Off-ramp",
+        "highway": "",
+        "group": "NA"
+      },
+      {
+        "id": 778,
+        "name": "SH74 Railway Bridge",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.439177,
+        "longitude": 172.647344,
+        "direction": "Southbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/778.jpg",
+        "description": "South along SH74 towards Belfast Rd",
+        "highway": "",
+        "group": "NA"
+      },
+      {
+        "id": 779,
+        "name": "SH74 Factory Rd ",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.447802,
+        "longitude": 172.646467,
+        "direction": "Southbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/779.jpg",
+        "description": "South along SH74 towards Belfast Rd Overbridge",
+        "highway": "",
+        "group": "NA"
+      },
+      {
+        "id": 780,
+        "name": "SH74 Radcliffe Rd",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.467919,
+        "longitude": 172.631653,
+        "direction": "Southbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/780.jpg",
+        "description": "South along SH74 towards Styx River Bridge",
+        "highway": "",
+        "group": "NA"
+      },
+      {
+        "id": 781,
+        "name": "SH74 Prestons Rd",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.47498,
+        "longitude": 172.630646,
+        "direction": "Southbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/781.jpg",
+        "description": "South along SH74 towards Queen Elizabeth II Dr roundabout",
+        "highway": "",
+        "group": "NA"
+      },
+      {
+        "id": 782,
+        "name": "SH74 QEII Dr Roundabout South",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.486765,
+        "longitude": 172.62878,
+        "direction": "Southbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/782.jpg",
+        "description": "South along SH74 Queen Elizabeth II Dr northbound off-ramp",
+        "highway": "",
+        "group": "NA"
+      },
+      {
+        "id": 783,
+        "name": "SH74 QEII Dr Roundabout North",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.485345,
+        "longitude": 172.630821,
+        "direction": "Southbound",
+        "offline": true,
+        "underMaintenance": false,
+        "imageUrl": "/camera/783.jpg",
+        "description": "South along SH74 Queen Elizabeth II Dr southbound off-ramp",
+        "highway": "",
+        "group": "NA"
+      },
+      {
+        "id": 754,
+        "name": "SH1 Tram Rd South",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.40789795745612,
+        "longitude": 172.6451928364974,
+        "direction": "Southbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/754.jpg",
+        "description": "South along Nthn Mwy from Tram Rd",
+        "highway": "SH1",
+        "group": "NA"
+      },
+      {
+        "id": 755,
+        "name": "SH1 Tram Rd West",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.408127,
+        "longitude": 172.645199,
+        "direction": "Westbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/755.jpg",
+        "description": "West along Tram Rd over Nthn Mwy",
+        "highway": "SH1",
+        "group": "NA"
+      },
+      {
+        "id": 756,
+        "name": "SH76 Springs Rd East",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.561593,
+        "longitude": 172.528445,
+        "direction": "Eastbound",
+        "offline": true,
+        "underMaintenance": false,
+        "imageUrl": "/camera/756.jpg",
+        "description": "East across Springs Rd roundabout",
+        "highway": "SH76H",
+        "group": "NA"
+      },
+      {
+        "id": 757,
+        "name": "SH76 Springs Rd South",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.561735,
+        "longitude": 172.528362,
+        "direction": "Southbound",
+        "offline": true,
+        "underMaintenance": false,
+        "imageUrl": "/camera/757.jpg",
+        "description": "South along Springs Rd from Springs Rd roundabout",
+        "highway": "SH76H",
+        "group": "NA"
+      },
+      {
+        "id": 758,
+        "name": "SH76 Springs Rd West",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.561461,
+        "longitude": 172.528378,
+        "direction": "Westbound",
+        "offline": true,
+        "underMaintenance": false,
+        "imageUrl": "/camera/758.jpg",
+        "description": "West along Halswell Juction Rd from Springs Rd roundabout",
+        "highway": "SH76H",
+        "group": "NA"
+      },
+      {
+        "id": 726,
+        "name": "SH75 Augustine Dr North",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.562436,
+        "longitude": 172.579745,
+        "direction": "Northbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/726.jpg",
+        "description": "SH75",
+        "highway": "SH75",
+        "group": "NA"
+      },
+      {
+        "id": 727,
+        "name": "SH75 Augustine Dr South",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.562605,
+        "longitude": 172.579515,
+        "direction": "Southbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/727.jpg",
+        "description": "SH75",
+        "highway": "SH75",
+        "group": "NA"
+      },
+      {
+        "id": 767,
+        "name": "SH1 Weedons Rd Interchange",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.582268,
+        "longitude": 172.409294,
+        "direction": "Southbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/767.jpg",
+        "description": "South along SH1 from Weedons Rd Overbridge",
+        "highway": "",
+        "group": "SH1"
+      },
+      {
+        "id": 768,
+        "name": "SH1/SH76 Interchange",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.565623,
+        "longitude": 172.447958,
+        "direction": "Northbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/768.jpg",
+        "description": "North along SH1 towards SH76 interchange",
+        "highway": "",
+        "group": "SH1"
+      },
+      {
+        "id": 762,
+        "name": "SH1 Berketts Rd",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.5747,
+        "longitude": 172.427058,
+        "direction": "Southbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/762.jpg",
+        "description": "South along SH1 towards Weedons Ross Rd",
+        "highway": "",
+        "group": "SH1"
+      },
+      {
+        "id": 268,
+        "name": "SH1 Waimakariri Bridge",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.415,
+        "longitude": 172.647,
+        "direction": "Northbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/268.jpg",
+        "description": "North over Waimakariri Bridge, Nthn Mwy",
+        "highway": "SH1",
+        "group": "SH1"
+      },
+      {
+        "id": 260,
+        "name": "SH1 Main South Rd",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.54336,
+        "longitude": 172.52569,
+        "direction": "Westbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/260.jpg",
+        "description": "West along Main South Rd from Carmen Rd",
+        "highway": "SH1",
+        "group": "SH1"
+      },
+      {
+        "id": 265,
+        "name": "SH1 Belfast North",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.451,
+        "longitude": 172.629,
+        "direction": "Northbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/265.jpg",
+        "description": "North along Main North Rd from Johns Rd",
+        "highway": "SH1J",
+        "group": "SH1"
+      },
+      {
+        "id": 266,
+        "name": "SH1 Belfast West",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.451118,
+        "longitude": 172.628069,
+        "direction": "Westbound",
+        "offline": true,
+        "underMaintenance": false,
+        "imageUrl": "/camera/266.jpg",
+        "description": "West along Johns Rd from Main North Rd",
+        "highway": "SH1J",
+        "group": "SH1"
+      },
+      {
+        "id": 261,
+        "name": "SH73 Yaldhurst Rd",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.53074,
+        "longitude": 172.56812,
+        "direction": "Westbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/261.jpg",
+        "description": "West along Yaldhurst Rd from Curletts Rd",
+        "highway": "SH73",
+        "group": "SH73"
+      },
+      {
+        "id": 258,
+        "name": "SH73 Blenheim Rd",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.53931,
+        "longitude": 172.56838,
+        "direction": "Southbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/258.jpg",
+        "description": "South along Curletts Rd from Blenheim Rd",
+        "highway": "SH73",
+        "group": "SH73"
+      },
+      {
+        "id": 283,
+        "name": "SH73/SH76 Interchange",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.54808,
+        "longitude": 172.57778,
+        "direction": "Eastbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/283.jpg",
+        "description": "East along Sthn Mwy at Curletts Rd Interchange",
+        "highway": "SH73",
+        "group": "SH73"
+      },
+      {
+        "id": 256,
+        "name": "SH74 Pages Rd",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.51132,
+        "longitude": 172.71618,
+        "direction": "Southbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/256.jpg",
+        "description": "South along ANZAC Dr from Pages Rd",
+        "highway": "SH74",
+        "group": "SH74"
+      },
+      {
+        "id": 263,
+        "name": "SH74 Queen Elizabeth II Dr",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.48457,
+        "longitude": 172.61631,
+        "direction": "Northbound",
+        "offline": true,
+        "underMaintenance": false,
+        "imageUrl": "/camera/263.jpg",
+        "description": "North along Main North Rd from Queen Elizabeth II Dr",
+        "highway": "SH74M",
+        "group": "SH74"
+      },
+      {
+        "id": 267,
+        "name": "SH74 Linwood Ave",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.546425,
+        "longitude": 172.695535,
+        "direction": "Northbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/267.jpg",
+        "description": "South along Dyers Rd from Linwood Ave",
+        "highway": "SH74",
+        "group": "SH74"
+      },
+      {
+        "id": 259,
+        "name": "SH76 Colombo St",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.547498,
+        "longitude": 172.636663,
+        "direction": "Westbound",
+        "offline": true,
+        "underMaintenance": false,
+        "imageUrl": "/camera/259.jpg",
+        "description": "West along Brougham St from Colombo St",
+        "highway": "SH76",
+        "group": "SH76"
+      },
+      {
+        "id": 763,
+        "name": "SH76 Marshs Rd",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.565319,
+        "longitude": 172.518967,
+        "direction": "Eastbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/763.jpg",
+        "description": "East along Sthn Mwy towards Springs Rd Overbridge",
+        "highway": "",
+        "group": "SH76"
+      },
+      {
+        "id": 764,
+        "name": "SH76 Trents Rd",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.563769,
+        "longitude": 172.481386,
+        "direction": "Eastbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/764.jpg",
+        "description": "East along Sthn Mwy towards Shands Rd Overbridge",
+        "highway": "",
+        "group": "SH76"
+      },
+      {
+        "id": 765,
+        "name": "SH76 Blakes Rd",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.562425,
+        "longitude": 172.490691,
+        "direction": "Eastbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/765.jpg",
+        "description": "East along Sthn Mwy towards Shands Rd Overbridge",
+        "highway": "",
+        "group": "SH76"
+      },
+      {
+        "id": 766,
+        "name": "SH76 Waterholes Rd",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.567772,
+        "longitude": 172.464054,
+        "direction": "Eastbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/766.jpg",
+        "description": "East along Sthn Mwy towards Trents Rd Overbridge",
+        "highway": "",
+        "group": "SH76"
+      },
+      {
+        "id": 759,
+        "name": "SH76 Halswell Junction Rd",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.564249,
+        "longitude": 172.534649,
+        "direction": "Eastbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/759.jpg",
+        "description": "East along Sthn Mwy from Halswell Junction Rd Overbridge",
+        "highway": "",
+        "group": "SH76"
+      },
+      {
+        "id": 760,
+        "name": "SH76 Springs Rd",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.564229,
+        "longitude": 172.526089,
+        "direction": "Eastbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/760.jpg",
+        "description": "East along Sthn Mwy across Springs Rd Overbridge",
+        "highway": "SH1",
+        "group": "SH76"
+      },
+      {
+        "id": 253,
+        "name": "SH1 Dunedin",
+        "region": {
+          "id": 13,
+          "name": "Otago"
+        },
+        "latitude": -45.888,
+        "longitude": 170.5,
+        "direction": "Northbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/253.jpg",
+        "description": "North along SH1 Andersons Bay Rd",
+        "highway": "SH1",
+        "group": "SH1"
+      },
+      {
+        "id": 254,
+        "name": "SH1 Caversham Mwy",
+        "region": {
+          "id": 13,
+          "name": "Otago"
+        },
+        "latitude": -45.88869,
+        "longitude": 170.49952,
+        "direction": "Westbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/254.jpg",
+        "description": "West along Caversham Mwy from Andersons Bay Rd",
+        "highway": "SH1",
+        "group": "SH1"
+      },
+      {
+        "id": 255,
+        "name": "SH1 Dunedin Southern Mwy",
+        "region": {
+          "id": 13,
+          "name": "Otago"
+        },
+        "latitude": -45.896579,
+        "longitude": 170.462609,
+        "direction": "Eastbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/255.jpg",
+        "description": "East along Dunedin Sthn Mwy from Mornington Rd",
+        "highway": "SH1",
+        "group": "SH1"
+      },
+      {
+        "id": 235,
+        "name": "SH1 Cobham Dr Roundabout",
+        "region": {
+          "id": 3,
+          "name": "Waikato"
+        },
+        "latitude": -37.800758,
+        "longitude": 175.319009,
+        "direction": "Northbound",
+        "offline": true,
+        "underMaintenance": false,
+        "imageUrl": "/camera/235.jpg",
+        "description": "North along SH1 Cambridge Rd",
+        "highway": "SH1",
+        "group": "SH1"
+      },
+      {
+        "id": 236,
+        "name": "SH1/SH26 Hillcrest Roundabout",
+        "region": {
+          "id": 3,
+          "name": "Waikato"
+        },
+        "latitude": -37.801197,
+        "longitude": 175.322985,
+        "direction": "Southbound",
+        "offline": true,
+        "underMaintenance": false,
+        "imageUrl": "/camera/236.jpg",
+        "description": "South along SH1 Cambridge Rd",
+        "highway": "SH1",
+        "group": "SH1"
+      },
+      {
+        "id": 238,
+        "name": "SH1/SH26 Hillcrest Roundabout",
+        "region": {
+          "id": 3,
+          "name": "Waikato"
+        },
+        "latitude": -37.801002,
+        "longitude": 175.322447,
+        "direction": "Westbound",
+        "offline": true,
+        "underMaintenance": false,
+        "imageUrl": "/camera/238.jpg",
+        "description": "West along SH1 Cambridge Rd",
+        "highway": "SH1",
+        "group": "SH1"
+      },
+      {
+        "id": 239,
+        "name": "SH1 Cobham Dr Roundabout",
+        "region": {
+          "id": 3,
+          "name": "Waikato"
+        },
+        "latitude": -37.800974,
+        "longitude": 175.318981,
+        "direction": "Westbound",
+        "offline": true,
+        "underMaintenance": false,
+        "imageUrl": "/camera/239.jpg",
+        "description": "West along SH1 Cobham Dr",
+        "highway": "SH1",
+        "group": "SH1"
+      },
+      {
+        "id": 240,
+        "name": "SH1 Cobham Dr Roundabout",
+        "region": {
+          "id": 3,
+          "name": "Waikato"
+        },
+        "latitude": -37.800828,
+        "longitude": 175.319329,
+        "direction": "Eastbound",
+        "offline": true,
+        "underMaintenance": false,
+        "imageUrl": "/camera/240.jpg",
+        "description": "East along SH1 Cambridge Rd",
+        "highway": "SH1",
+        "group": "SH1"
+      },
+      {
+        "id": 241,
+        "name": "SH1/SH3 Ohaupo Rd Intersection",
+        "region": {
+          "id": 3,
+          "name": "Waikato"
+        },
+        "latitude": -37.808001,
+        "longitude": 175.280243,
+        "direction": "Northbound",
+        "offline": true,
+        "underMaintenance": false,
+        "imageUrl": "/camera/241.jpg",
+        "description": "North along Ohaupo Rd",
+        "highway": "SH1",
+        "group": "SH1"
+      },
+      {
+        "id": 242,
+        "name": "SH1/SH3 Ohaupo Rd Intersection",
+        "region": {
+          "id": 3,
+          "name": "Waikato"
+        },
+        "latitude": -37.808221,
+        "longitude": 175.280014,
+        "direction": "Eastbound",
+        "offline": true,
+        "underMaintenance": false,
+        "imageUrl": "/camera/242.jpg",
+        "description": "East along SH1 Lorne St",
+        "highway": "SH1",
+        "group": "SH1"
+      },
+      {
+        "id": 243,
+        "name": "SH1/SH3 Ohaupo Rd Intersection",
+        "region": {
+          "id": 3,
+          "name": "Waikato"
+        },
+        "latitude": -37.80829,
+        "longitude": 175.280354,
+        "direction": "Southbound",
+        "offline": true,
+        "underMaintenance": false,
+        "imageUrl": "/camera/243.jpg",
+        "description": "South along SH3 Ohaupo Rd",
+        "highway": "SH1",
+        "group": "SH1"
+      },
+      {
+        "id": 244,
+        "name": "SH1/SH3 Ohaupo Rd Intersection",
+        "region": {
+          "id": 3,
+          "name": "Waikato"
+        },
+        "latitude": -37.808111,
+        "longitude": 175.28051,
+        "direction": "Westbound",
+        "offline": true,
+        "underMaintenance": false,
+        "imageUrl": "/camera/244.jpg",
+        "description": "West along SH1 Kahikatea Dr",
+        "highway": "SH1",
+        "group": "SH1"
+      },
+      {
+        "id": 245,
+        "name": "SH1/SH23 Massey St Intersection",
+        "region": {
+          "id": 3,
+          "name": "Waikato"
+        },
+        "latitude": -37.788923,
+        "longitude": 175.259582,
+        "direction": "Northbound",
+        "offline": true,
+        "underMaintenance": false,
+        "imageUrl": "/camera/245.jpg",
+        "description": "North along SH1 Lincoln St",
+        "highway": "SH1",
+        "group": "SH1"
+      },
+      {
+        "id": 246,
+        "name": "SH1/SH23 Massey St Intersection",
+        "region": {
+          "id": 3,
+          "name": "Waikato"
+        },
+        "latitude": -37.789,
+        "longitude": 175.259,
+        "direction": "Westbound",
+        "offline": true,
+        "underMaintenance": false,
+        "imageUrl": "/camera/246.jpg",
+        "description": "West along SH23 Massey St",
+        "highway": "SH1",
+        "group": "SH1"
+      },
+      {
+        "id": 247,
+        "name": "SH1/SH23 Massey St Intersection",
+        "region": {
+          "id": 3,
+          "name": "Waikato"
+        },
+        "latitude": -37.789285,
+        "longitude": 175.259745,
+        "direction": "Southbound",
+        "offline": true,
+        "underMaintenance": false,
+        "imageUrl": "/camera/247.jpg",
+        "description": "South along SH1 Greenwood St",
+        "highway": "SH1",
+        "group": "SH1"
+      },
+      {
+        "id": 248,
+        "name": "SH1/SH23 Massey St Intersection",
+        "region": {
+          "id": 3,
+          "name": "Waikato"
+        },
+        "latitude": -37.788938,
+        "longitude": 175.260011,
+        "direction": "Eastbound",
+        "offline": true,
+        "underMaintenance": false,
+        "imageUrl": "/camera/248.jpg",
+        "description": "East over Hall St Overbridge",
+        "highway": "SH1",
+        "group": "SH1"
+      },
+      {
+        "id": 249,
+        "name": "Te Rapa Rd/Wairere Dr Intersection",
+        "region": {
+          "id": 3,
+          "name": "Waikato"
+        },
+        "latitude": -37.749758,
+        "longitude": 175.236791,
+        "direction": "Northbound",
+        "offline": true,
+        "underMaintenance": false,
+        "imageUrl": "/camera/249.jpg",
+        "description": "North along Te Rapa Rd",
+        "highway": "ART",
+        "group": "SH1"
+      },
+      {
+        "id": 250,
+        "name": "Te Rapa Rd/Wairere Dr Intersection",
+        "region": {
+          "id": 3,
+          "name": "Waikato"
+        },
+        "latitude": -37.750182,
+        "longitude": 175.236555,
+        "direction": "Westbound",
+        "offline": true,
+        "underMaintenance": false,
+        "imageUrl": "/camera/250.jpg",
+        "description": "West along Wairere Dr",
+        "highway": "ART",
+        "group": "SH1"
+      },
+      {
+        "id": 251,
+        "name": "Te Rapa Rd/Wairere Dr Intersection",
+        "region": {
+          "id": 3,
+          "name": "Waikato"
+        },
+        "latitude": -37.750212,
+        "longitude": 175.237207,
+        "direction": "Southbound",
+        "offline": true,
+        "underMaintenance": false,
+        "imageUrl": "/camera/251.jpg",
+        "description": "South along Te Rapa Rd",
+        "highway": "ART",
+        "group": "SH1"
+      },
+      {
+        "id": 252,
+        "name": "Te Rapa Rd/Wairere Dr Intersection",
+        "region": {
+          "id": 3,
+          "name": "Waikato"
+        },
+        "latitude": -37.749885,
+        "longitude": 175.237228,
+        "direction": "Eastbound",
+        "offline": true,
+        "underMaintenance": false,
+        "imageUrl": "/camera/252.jpg",
+        "description": "East along Wairere Dr",
+        "highway": "ART",
+        "group": "SH1"
+      },
+      {
+        "id": 237,
+        "name": "SH1/SH26 Hillcrest Roundabout",
+        "region": {
+          "id": 3,
+          "name": "Waikato"
+        },
+        "latitude": -37.800933,
+        "longitude": 175.322773,
+        "direction": "Eastbound",
+        "offline": true,
+        "underMaintenance": false,
+        "imageUrl": "/camera/237.jpg",
+        "description": "East along SH26 Morrinsville Rd",
+        "highway": "SH1",
+        "group": "SH26"
+      },
+      {
+        "id": 739,
+        "name": "SH2/SH50/SH51 Taradale Rd Roundabout",
+        "region": {
+          "id": 6,
+          "name": "Hawkes Bay"
+        },
+        "latitude": -39.511299,
+        "longitude": 176.876677,
+        "direction": "Northbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/739.jpg",
+        "description": "North along SH2/SH50 across Taradale Rd roundabout",
+        "highway": "SH2",
+        "group": "NA"
+      },
+      {
+        "id": 740,
+        "name": "SH2 Watchman Rd Roundabout",
+        "region": {
+          "id": 6,
+          "name": "Hawkes Bay"
+        },
+        "latitude": -39.474114,
+        "longitude": 176.877272,
+        "direction": "Northbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/740.jpg",
+        "description": "North along SH2 from Watchman Rd roundabout",
+        "highway": "SH2",
+        "group": "NA"
+      },
+      {
+        "id": 741,
+        "name": "SH2 Meeanee Rd Interchange",
+        "region": {
+          "id": 6,
+          "name": "Hawkes Bay"
+        },
+        "latitude": -39.53946,
+        "longitude": 176.86055,
+        "direction": "Northbound",
+        "offline": true,
+        "underMaintenance": false,
+        "imageUrl": "/camera/741.jpg",
+        "description": "North along SH2 at Meeanee Rd interchange",
+        "highway": "SH2",
+        "group": "NA"
+      },
+      {
+        "id": 742,
+        "name": "SH2/SH50 Prebensen Dr Roundabout",
+        "region": {
+          "id": 6,
+          "name": "Hawkes Bay"
+        },
+        "latitude": -39.496227,
+        "longitude": 176.873477,
+        "direction": "Eastbound",
+        "offline": true,
+        "underMaintenance": false,
+        "imageUrl": "/camera/742.jpg",
+        "description": "East along SH50 (towards City Centre) from Prebensen Dr roundabout",
+        "highway": "SH2",
+        "group": "NA"
+      },
+      {
+        "id": 713,
+        "name": "Williams St / Kaiapoi Bridge",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.3827,
+        "longitude": 172.657059,
+        "direction": "Southbound",
+        "offline": true,
+        "underMaintenance": false,
+        "imageUrl": "/camera/713.jpg",
+        "description": "South along Williams St from Kaiapoi Bridge",
+        "highway": "ART",
+        "group": "NA"
+      },
+      {
+        "id": 646,
+        "name": "SH1 Spring Creek",
+        "region": {
+          "id": 10,
+          "name": "Nelson/Marlborough"
+        },
+        "latitude": -41.458547,
+        "longitude": 173.963118,
+        "direction": "Southbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/646.jpg",
+        "description": "South along SH1 towards junction with SH62",
+        "highway": "SH1",
+        "group": "NA"
+      },
+      {
+        "id": 650,
+        "name": "SH6 Blenheim",
+        "region": {
+          "id": 10,
+          "name": "Nelson/Marlborough"
+        },
+        "latitude": -41.509186,
+        "longitude": 173.935201,
+        "direction": "Eastbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/650.jpg",
+        "description": "East along SH6 by Springlands Shopping Centre",
+        "highway": "SH6",
+        "group": "NA"
+      },
+      {
+        "id": 657,
+        "name": "SH1 Picton North",
+        "region": {
+          "id": 10,
+          "name": "Nelson/Marlborough"
+        },
+        "latitude": -41.301216,
+        "longitude": 173.996527,
+        "direction": "Northbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/657.jpg",
+        "description": "North towards Picton",
+        "highway": "SH1",
+        "group": "NA"
+      },
+      {
+        "id": 658,
+        "name": "SH1 Blenheim North",
+        "region": {
+          "id": 10,
+          "name": "Nelson/Marlborough"
+        },
+        "latitude": -41.508696,
+        "longitude": 173.959086,
+        "direction": "Northbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/658.jpg",
+        "description": "North along SH1 towards Picton at SH6 roundabout",
+        "highway": "SH1",
+        "group": "NA"
+      },
+      {
+        "id": 661,
+        "name": "SH7 Reefton",
+        "region": {
+          "id": 12,
+          "name": "West Coast"
+        },
+        "latitude": -42.119841,
+        "longitude": 171.871253,
+        "direction": "Westbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/661.jpg",
+        "description": "West along SH7 (Broadway) towards Reefton",
+        "highway": "SH7",
+        "group": "SH7"
+      },
+      {
+        "id": 647,
+        "name": "SH63 St Arnaud",
+        "region": {
+          "id": 10,
+          "name": "Nelson/Marlborough"
+        },
+        "latitude": -41.801028,
+        "longitude": 172.849793,
+        "direction": "Eastbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/647.jpg",
+        "description": "East along SH63 in St Arnaud",
+        "highway": "SH63",
+        "group": "NA"
+      },
+      {
+        "id": 648,
+        "name": "SH6 Murchison",
+        "region": {
+          "id": 10,
+          "name": "Nelson/Marlborough"
+        },
+        "latitude": -41.800115,
+        "longitude": 172.322831,
+        "direction": "Eastbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/648.jpg",
+        "description": "East along SH6 in Murchison",
+        "highway": "SH6",
+        "group": "NA"
+      },
+      {
+        "id": 627,
+        "name": "SH6/SH6A Frankton Roundabout",
+        "region": {
+          "id": 13,
+          "name": "Otago"
+        },
+        "latitude": -45.01584,
+        "longitude": 168.731767,
+        "direction": "Southbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/627.jpg",
+        "description": "South along SH6 Kawarau Rd from SH6A Frankton Roundabout",
+        "highway": "SH6",
+        "group": "NA"
+      },
+      {
+        "id": 746,
+        "name": "SH1 Albany St South",
+        "region": {
+          "id": 13,
+          "name": "Otago"
+        },
+        "latitude": -45.866842,
+        "longitude": 170.510978,
+        "direction": "Southbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/746.jpg",
+        "description": "South along Gowland St from Albany St",
+        "highway": "SH1",
+        "group": "SH1"
+      },
+      {
+        "id": 747,
+        "name": "SH1 St Andrew St",
+        "region": {
+          "id": 13,
+          "name": "Otago"
+        },
+        "latitude": -45.87245,
+        "longitude": 170.507747,
+        "direction": "Northbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/747.jpg",
+        "description": "North along Cumberland St from St Andrew St",
+        "highway": "SH1",
+        "group": "SH1"
+      },
+      {
+        "id": 748,
+        "name": "SH1 Queens Gardens",
+        "region": {
+          "id": 13,
+          "name": "Otago"
+        },
+        "latitude": -45.878315,
+        "longitude": 170.504628,
+        "direction": "Southbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/748.jpg",
+        "description": "North along Queens Gardens",
+        "highway": "SH1",
+        "group": "SH1"
+      },
+      {
+        "id": 749,
+        "name": "SH1 Albany St North",
+        "region": {
+          "id": 13,
+          "name": "Otago"
+        },
+        "latitude": -45.866536,
+        "longitude": 170.50947,
+        "direction": "Northbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/749.jpg",
+        "description": "North along Great King St from Albany St",
+        "highway": "SH1",
+        "group": "SH1"
+      },
+      {
+        "id": 750,
+        "name": "SH1 Burlington St",
+        "region": {
+          "id": 13,
+          "name": "Otago"
+        },
+        "latitude": -45.877053,
+        "longitude": 170.504596,
+        "direction": "Southbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/750.jpg",
+        "description": "South along Queens Gardens from Burlington St",
+        "highway": "SH1",
+        "group": "SH1"
+      },
+      {
+        "id": 623,
+        "name": "SH6 Frankton",
+        "region": {
+          "id": 13,
+          "name": "Otago"
+        },
+        "latitude": -45.02751,
+        "longitude": 168.734043,
+        "direction": "Southbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/623.jpg",
+        "description": "South along SH6 over Kawarau River Bridge",
+        "highway": "SH6",
+        "group": "SH6"
+      },
+      {
+        "id": 621,
+        "name": "SH6A Queenstown Sth",
+        "region": {
+          "id": 13,
+          "name": "Otago"
+        },
+        "latitude": -45.031031,
+        "longitude": 168.662605,
+        "direction": "Eastbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/621.jpg",
+        "description": "East along Stanley St from Ballarat St",
+        "highway": "SH6A",
+        "group": "SH6A"
+      },
+      {
+        "id": 622,
+        "name": "SH6A Queenstown Nth",
+        "region": {
+          "id": 13,
+          "name": "Otago"
+        },
+        "latitude": -45.030105,
+        "longitude": 168.661541,
+        "direction": "Eastbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/622.jpg",
+        "description": "East along Stanley St from Shotover St",
+        "highway": "SH6A",
+        "group": "SH6A"
+      },
+      {
+        "id": 840,
+        "name": "SH77 Rakaia Gorge",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -43.518198,
+        "longitude": 171.659349,
+        "direction": "Westbound",
+        "offline": true,
+        "underMaintenance": false,
+        "imageUrl": "/camera/840.jpg",
+        "description": "West across both Rakaia Gorge Bridges",
+        "group": "SH77"
+      },
+      {
+        "id": 733,
+        "name": "SH79 Orari East",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -44.043279,
+        "longitude": 171.271456,
+        "direction": "Eastbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/733.jpg",
+        "description": "East along SH79 to Route 72 Junction",
+        "highway": "SH79",
+        "group": "SH79"
+      },
+      {
+        "id": 734,
+        "name": "SH79 Orari Bridge",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -44.043811,
+        "longitude": 171.270721,
+        "direction": "Westbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/734.jpg",
+        "description": "West along Upper Orari Bridge",
+        "highway": "SH79",
+        "group": "SH79"
+      },
+      {
+        "id": 735,
+        "name": "SH8 Burkes Pass",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -44.089907,
+        "longitude": 170.601734,
+        "direction": "Eastbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/735.jpg",
+        "description": "East along SH8 towards Burkes Pass township",
+        "highway": "SH8",
+        "group": "SH8"
+      },
+      {
+        "id": 725,
+        "name": "SH8 Lindis Pass",
+        "region": {
+          "id": 13,
+          "name": "Otago"
+        },
+        "latitude": -44.58633,
+        "longitude": 169.646311,
+        "direction": "Southbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/725.jpg",
+        "description": "South along SH8 towards Lindis Pass Summit Lookout",
+        "highway": "SH8",
+        "group": "SH8"
+      },
+      {
+        "id": 730,
+        "name": "SH80 Pukaki Junction",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -44.187724,
+        "longitude": 170.124617,
+        "direction": "Southbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/730.jpg",
+        "description": "South along SH80 towards SH80/SH8 Pukaki Junction",
+        "highway": "SH80",
+        "group": "SH80"
+      },
+      {
+        "id": 731,
+        "name": "SH80 Aoraki Mt Cook Hwy",
+        "region": {
+          "id": 11,
+          "name": "Canterbury"
+        },
+        "latitude": -44.187562,
+        "longitude": 170.12378,
+        "direction": "Northbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/731.jpg",
+        "description": "North along SH80 from SH80/SH8 Pukaki Junction",
+        "highway": "SH88",
+        "group": "SH80"
+      },
+      {
+        "id": 608,
+        "name": "SH1 Desert Rd",
+        "region": {
+          "id": 3,
+          "name": "Waikato"
+        },
+        "latitude": -39.294802,
+        "longitude": 175.741135,
+        "direction": "Northbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/608.jpg",
+        "description": "North along SH1 Desert Rd at Summit",
+        "highway": "SH1",
+        "group": "SH1"
+      },
+      {
+        "id": 638,
+        "name": "SH1 Waihohonu Bridge",
+        "region": {
+          "id": 3,
+          "name": "Waikato"
+        },
+        "latitude": -39.217695,
+        "longitude": 175.735945,
+        "direction": "Northbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/638.jpg",
+        "description": "North along SH1 Desert Road at Waihohonu Bridge",
+        "highway": "SH1",
+        "group": "SH1"
+      },
+      {
+        "id": 639,
+        "name": "SH1 South of Waiouru",
+        "region": {
+          "id": 8,
+          "name": "Manawatu-Whanganui"
+        },
+        "latitude": -39.530931,
+        "longitude": 175.68276,
+        "direction": "Southbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/639.jpg",
+        "description": "South along SH1 at Peter's Hill",
+        "highway": "SH1",
+        "group": "SH1"
+      },
+      {
+        "id": 603,
+        "name": "SH29 Kaimai Eastern",
+        "region": {
+          "id": 4,
+          "name": "Bay Of Plenty"
+        },
+        "latitude": -37.836873,
+        "longitude": 175.977909,
+        "direction": "Westbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/603.jpg",
+        "description": "West along SH29 Kaimai Ranges",
+        "highway": "SH29",
+        "group": "SH29"
+      },
+      {
+        "id": 604,
+        "name": "SH29 Kaimai Western",
+        "region": {
+          "id": 3,
+          "name": "Waikato"
+        },
+        "latitude": -37.882206,
+        "longitude": 175.905293,
+        "direction": "Eastbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/604.jpg",
+        "description": "East along SH29 Kaimai Ranges",
+        "highway": "SH29",
+        "group": "SH29"
+      },
+      {
+        "id": 605,
+        "name": "SH29 Eastern Summit",
+        "region": {
+          "id": 4,
+          "name": "Bay Of Plenty"
+        },
+        "latitude": -37.866012,
+        "longitude": 175.942052,
+        "direction": "Westbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/605.jpg",
+        "description": "West along SH29 Kaimai Ranges (Summit)",
+        "highway": "SH29",
+        "group": "SH29"
+      },
+      {
+        "id": 606,
+        "name": "SH29 Western Summit",
+        "region": {
+          "id": 3,
+          "name": "Waikato"
+        },
+        "latitude": -37.87864,
+        "longitude": 175.926655,
+        "direction": "Eastbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/606.jpg",
+        "description": "East along SH29 Kaimai Ranges (Summit)",
+        "highway": "SH29",
+        "group": "SH29"
+      },
+      {
+        "id": 751,
+        "name": "Kaimai Summit",
+        "region": {
+          "id": 3,
+          "name": "Waikato"
+        },
+        "latitude": -37.87017398,
+        "longitude": 175.9336401,
+        "direction": "Eastbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/751.jpg",
+        "description": "SH29 Kaimai Summit",
+        "highway": "SH29",
+        "group": "SH29"
+      },
+      {
+        "id": 752,
+        "name": "Kaimai Lookout Eastbound",
+        "region": {
+          "id": 3,
+          "name": "Waikato"
+        },
+        "latitude": -37.879389,
+        "longitude": 175.927361,
+        "direction": "Eastbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/752.jpg",
+        "description": "SH29 Kaimai Lookout Eastbound",
+        "highway": "SH29",
+        "group": "SH29"
+      },
+      {
+        "id": 753,
+        "name": "Kaimai Lookout Westbound",
+        "region": {
+          "id": 3,
+          "name": "Waikato"
+        },
+        "latitude": -37.879389,
+        "longitude": 175.927361,
+        "direction": "Westbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/753.jpg",
+        "description": "SH29 Kaimai Lookout Westbound",
+        "highway": "SH29",
+        "group": "SH29"
+      },
+      {
+        "id": 812,
+        "name": "Otaki Main Highway",
+        "region": {
+          "id": 9,
+          "name": "Wellington"
+        },
+        "latitude": -40.75959,
+        "longitude": 175.15858,
+        "direction": "Southbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/812.jpg",
+        "description": "Looking south, north of the Mill Road/Main Highway roundabout.",
+        "highway": "Old SH1",
+        "group": "Old SH1"
+      },
+      {
+        "id": 813,
+        "name": "SH1 Waitohu Stream",
+        "region": {
+          "id": 9,
+          "name": "Wellington"
+        },
+        "latitude": -40.74893,
+        "longitude": 175.16644,
+        "direction": "Northbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/813.jpg",
+        "description": "Looking north, north Waitohu Stream bridge. ",
+        "highway": "SH1",
+        "group": "SH1"
+      },
+      {
+        "id": 814,
+        "name": "SH1 Lawlors Rd",
+        "region": {
+          "id": 9,
+          "name": "Wellington"
+        },
+        "latitude": -40.743007,
+        "longitude": 175.171708,
+        "direction": "Southbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/814.jpg",
+        "description": "Looking south, south of Lawlors Road.",
+        "highway": "SH1",
+        "group": "SH1"
+      },
+      {
+        "id": 804,
+        "name": "SH1 Makahuri",
+        "region": {
+          "id": 9,
+          "name": "Wellington"
+        },
+        "latitude": -40.82047,
+        "longitude": 175.10235,
+        "direction": "Northbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/804.jpg",
+        "description": "North from south of the railway overpass bridge.",
+        "highway": "SH1",
+        "group": "SH1"
+      },
+      {
+        "id": 805,
+        "name": "SH1 Gear Rd Emergency Access",
+        "region": {
+          "id": 9,
+          "name": "Wellington"
+        },
+        "latitude": -40.80976,
+        "longitude": 175.11629,
+        "direction": "Southbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/805.jpg",
+        "description": "South adjacent to the bend of Gear Road.",
+        "highway": "Sh1",
+        "group": "SH1"
+      },
+      {
+        "id": 806,
+        "name": "SH1 Jim Winiata Way",
+        "region": {
+          "id": 9,
+          "name": "Wellington"
+        },
+        "latitude": -40.78968,
+        "longitude": 175.13189,
+        "direction": "Southbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/806.jpg",
+        "description": "South towards the School Road Overbirdge.",
+        "highway": "SH1",
+        "group": "SH1"
+      },
+      {
+        "id": 807,
+        "name": "SH1 Old Hautere Rd ",
+        "region": {
+          "id": 9,
+          "name": "Wellington"
+        },
+        "latitude": -40.78129,
+        "longitude": 175.13856,
+        "direction": "Northbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/807.jpg",
+        "description": "North towards Otaki Offramp.",
+        "highway": "SH1",
+        "group": "SH1"
+      },
+      {
+        "id": 808,
+        "name": "SH1 Otaki Gorge Rd",
+        "region": {
+          "id": 9,
+          "name": "Wellington"
+        },
+        "latitude": -40.77493,
+        "longitude": 175.14481,
+        "direction": "Southbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/808.jpg",
+        "description": "South from the Otaki Gorge Road overpass bridge.",
+        "highway": "SH1",
+        "group": "SH1"
+      },
+      {
+        "id": 809,
+        "name": "SH1 Otaki Rail Station",
+        "region": {
+          "id": 9,
+          "name": "Wellington"
+        },
+        "latitude": -40.76431,
+        "longitude": 175.15459,
+        "direction": "Northbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/809.jpg",
+        "description": "North from Otaki Rail station.  ",
+        "highway": "SH1",
+        "group": "SH1"
+      },
+      {
+        "id": 810,
+        "name": "SH1 Rahui Rd",
+        "region": {
+          "id": 9,
+          "name": "Wellington"
+        },
+        "latitude": -40.76149,
+        "longitude": 175.15986,
+        "direction": "Southbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/810.jpg",
+        "description": "South from Rahui Road overpass bridge .",
+        "highway": "SH1",
+        "group": "SH1"
+      },
+      {
+        "id": 811,
+        "name": "SH1 County Rd",
+        "region": {
+          "id": 9,
+          "name": "Wellington"
+        },
+        "latitude": -40.75829,
+        "longitude": 175.16166,
+        "direction": "Northbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/811.jpg",
+        "description": "North from County Road.",
+        "highway": "SH1",
+        "group": "SH1"
+      },
+      {
+        "id": 828,
+        "name": "SH1 Clifton Terrace",
+        "region": {
+          "id": 9,
+          "name": "Wellington"
+        },
+        "latitude": -41.283374,
+        "longitude": 174.773778,
+        "direction": "Southbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/828.jpg",
+        "description": "South view from north of Terrace Tunnel SH1",
+        "highway": "SH1",
+        "group": "SH1"
+      },
+      {
+        "id": 787,
+        "name": "SH1 Mackays Crossing",
+        "region": {
+          "id": 9,
+          "name": "Wellington"
+        },
+        "latitude": -40.971228,
+        "longitude": 174.983048,
+        "direction": "Southbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/787.jpg",
+        "description": "South along Transmission Gully Mwy from Mackays Crossing Interchange",
+        "highway": "SH1",
+        "group": "SH1"
+      },
+      {
+        "id": 789,
+        "name": "SH1 Paekakariki ",
+        "region": {
+          "id": 9,
+          "name": "Wellington"
+        },
+        "latitude": -40.982679,
+        "longitude": 174.970742,
+        "direction": "Southbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/789.jpg",
+        "description": "South along Transmission Gully Mwy from Paekakariki Interchange",
+        "highway": "SH1",
+        "group": "SH1"
+      },
+      {
+        "id": 790,
+        "name": "SH1 Pauatahanui South",
+        "region": {
+          "id": 9,
+          "name": "Wellington"
+        },
+        "latitude": -41.11331,
+        "longitude": 174.918456,
+        "direction": "Southbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/790.jpg",
+        "description": "South along Transmission Gully Mwy from SH58  Pauatahanui Interchange",
+        "highway": "SH1",
+        "group": "SH1"
+      },
+      {
+        "id": 791,
+        "name": "SH1 Pauatahanui North",
+        "region": {
+          "id": 9,
+          "name": "Wellington"
+        },
+        "latitude": -41.112172,
+        "longitude": 174.917842,
+        "direction": "Northbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/791.jpg",
+        "description": "North along Transmission Gully Mwy from SH58  Pauatahanui Interchange",
+        "highway": "SH1",
+        "group": "SH1"
+      },
+      {
+        "id": 792,
+        "name": "SH1 Waitangirua South",
+        "region": {
+          "id": 9,
+          "name": "Wellington"
+        },
+        "latitude": -41.132137,
+        "longitude": 174.901206,
+        "direction": "Southbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/792.jpg",
+        "description": "South along Transmission Gully Mwy from Waitangirua Interchange",
+        "highway": "SH1",
+        "group": "SH1"
+      },
+      {
+        "id": 793,
+        "name": "SH1 Waitangirua North",
+        "region": {
+          "id": 9,
+          "name": "Wellington"
+        },
+        "latitude": -41.131795,
+        "longitude": 174.90002,
+        "direction": "Northbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/793.jpg",
+        "description": "North along Transmission Gully Mwy from Waitangirua Interchange",
+        "highway": "SH1",
+        "group": "SH1"
+      },
+      {
+        "id": 794,
+        "name": "SH1 Kenepuru ",
+        "region": {
+          "id": 9,
+          "name": "Wellington"
+        },
+        "latitude": -41.151869,
+        "longitude": 174.844891,
+        "direction": "Southbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/794.jpg",
+        "description": "South along Transmission Gully Mwy from Kenepuru Interchange",
+        "highway": "SH1",
+        "group": "SH1"
+      },
+      {
+        "id": 795,
+        "name": "SH1 Churton Park South",
+        "region": {
+          "id": 9,
+          "name": "Wellington"
+        },
+        "latitude": -41.205749,
+        "longitude": 174.818448,
+        "direction": "Southbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/795.jpg",
+        "description": "South along SH1 from Churton Park Interchange",
+        "highway": "SH1",
+        "group": "SH1"
+      },
+      {
+        "id": 796,
+        "name": "SH1 Churton Park North",
+        "region": {
+          "id": 9,
+          "name": "Wellington"
+        },
+        "latitude": -41.204499,
+        "longitude": 174.821357,
+        "direction": "Northbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/796.jpg",
+        "description": "North along SH1 from Churton Park Interchange",
+        "highway": "SH1",
+        "group": "SH1"
+      },
+      {
+        "id": 282,
+        "name": "SH1/SH2 Interchange",
+        "region": {
+          "id": 9,
+          "name": "Wellington"
+        },
+        "latitude": -41.248069,
+        "longitude": 174.813576,
+        "direction": "Southbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/282.jpg",
+        "description": "South along Urban Mwy from SH1/SH2 Interchange",
+        "highway": "SH1",
+        "group": "SH1"
+      },
+      {
+        "id": 233,
+        "name": "SH1 Otaki",
+        "region": {
+          "id": 9,
+          "name": "Wellington"
+        },
+        "latitude": -40.762458,
+        "longitude": 175.155501,
+        "direction": "Northbound",
+        "offline": true,
+        "underMaintenance": false,
+        "imageUrl": "/camera/233.jpg",
+        "description": "North along SH1 at Otaki",
+        "highway": "SH1",
+        "group": "SH1"
+      },
+      {
+        "id": 226,
+        "name": "SH1 Johnsonville",
+        "region": {
+          "id": 9,
+          "name": "Wellington"
+        },
+        "latitude": -41.227951,
+        "longitude": 174.808116,
+        "direction": "Southbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/226.jpg",
+        "description": "South along SH1 from Johnsonville Off-ramp",
+        "highway": "SH1",
+        "group": "SH1"
+      },
+      {
+        "id": 227,
+        "name": "SH1 Newlands",
+        "region": {
+          "id": 9,
+          "name": "Wellington"
+        },
+        "latitude": -41.231877,
+        "longitude": 174.809546,
+        "direction": "Southbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/227.jpg",
+        "description": "South along SH1 from Newlands Rd",
+        "highway": "SH1",
+        "group": "SH1"
+      },
+      {
+        "id": 228,
+        "name": "SH1 Ngauranga Gorge",
+        "region": {
+          "id": 9,
+          "name": "Wellington"
+        },
+        "latitude": -41.241,
+        "longitude": 174.809,
+        "direction": "Southbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/228.jpg",
+        "description": "South along SH1 in the Ngauranga Gorge",
+        "highway": "SH1",
+        "group": "SH1"
+      },
+      {
+        "id": 230,
+        "name": "SH1 Tinakori Rd On-ramp",
+        "region": {
+          "id": 9,
+          "name": "Wellington"
+        },
+        "latitude": -41.276291,
+        "longitude": 174.773064,
+        "direction": "Northbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/230.jpg",
+        "description": "North along Urban Mwy from Tinakori Rd On-ramp",
+        "highway": "SH1",
+        "group": "SH1"
+      },
+      {
+        "id": 232,
+        "name": "SH2 Petone",
+        "region": {
+          "id": 9,
+          "name": "Wellington"
+        },
+        "latitude": -41.224,
+        "longitude": 174.86,
+        "direction": "Southbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/232.jpg",
+        "description": "South along SH2 from Petone Off-ramp",
+        "highway": "SH2",
+        "group": "SH2"
+      },
+      {
+        "id": 277,
+        "name": "SH1 Tawa",
+        "region": {
+          "id": 9,
+          "name": "Wellington"
+        },
+        "latitude": -41.177675,
+        "longitude": 174.829953,
+        "direction": "Northbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/277.jpg",
+        "description": "North along SH1 north of Tawa Interchange",
+        "highway": "SH1",
+        "group": "SH2"
+      },
+      {
+        "id": 278,
+        "name": "SH2 Melling",
+        "region": {
+          "id": 9,
+          "name": "Wellington"
+        },
+        "latitude": -41.203,
+        "longitude": 174.907,
+        "direction": "Southbound",
+        "offline": true,
+        "underMaintenance": false,
+        "imageUrl": "/camera/278.jpg",
+        "description": "South along SH2 at Melling Interchange",
+        "highway": "SH2",
+        "group": "SH2"
+      },
+      {
+        "id": 722,
+        "name": "SH2 Kennedy Good Bridge",
+        "region": {
+          "id": 9,
+          "name": "Wellington"
+        },
+        "latitude": -41.189939,
+        "longitude": 174.929934,
+        "direction": "Southbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/722.jpg",
+        "description": "Looking south along SH2 toward Belmont",
+        "highway": "SH2",
+        "group": "SH2"
+      },
+      {
+        "id": 719,
+        "name": "SH59 Pukerua Bay",
+        "region": {
+          "id": 9,
+          "name": "Wellington"
+        },
+        "latitude": -41.0287516,
+        "longitude": 174.8993504,
+        "direction": "Northbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/719.jpg",
+        "description": "Looking north along SH59 toward Paekakariki",
+        "highway": "SH59",
+        "group": "SH59"
+      },
+      {
+        "id": 720,
+        "name": "SH59 Airlie Road",
+        "region": {
+          "id": 9,
+          "name": "Wellington"
+        },
+        "latitude": -41.057605,
+        "longitude": 174.87605,
+        "direction": "Northbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/720.jpg",
+        "description": "Looking north along SH59 toward Pukerua Bay",
+        "highway": "SH59",
+        "group": "SH59"
+      },
+      {
+        "id": 279,
+        "name": "SH59 Paekakariki",
+        "region": {
+          "id": 9,
+          "name": "Wellington"
+        },
+        "latitude": -40.999745,
+        "longitude": 174.939671,
+        "direction": "Southbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/279.jpg",
+        "description": "South along SH59 at Paekakariki",
+        "highway": "SH59",
+        "group": "SH59"
+      },
+      {
+        "id": 280,
+        "name": "SH59 Plimmerton",
+        "region": {
+          "id": 9,
+          "name": "Wellington"
+        },
+        "latitude": -41.083,
+        "longitude": 174.869,
+        "direction": "Northbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/280.jpg",
+        "description": "North along SH59 from Plimmerton Roundabout",
+        "highway": "SH59",
+        "group": "SH59"
+      },
+      {
+        "id": 637,
+        "name": "SH59 Paremata",
+        "region": {
+          "id": 9,
+          "name": "Wellington"
+        },
+        "latitude": -41.105628,
+        "longitude": 174.868586,
+        "direction": "Southbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/637.jpg",
+        "description": "South along SH59 from Paremata Roundabout",
+        "highway": "SH59",
+        "group": "SH59"
+      },
+      {
+        "id": 801,
+        "name": "Stokes Valley Roundabout SB",
+        "region": {
+          "id": 9,
+          "name": "Wellington"
+        },
+        "latitude": -41.160856,
+        "longitude": 174.981161,
+        "direction": "Southbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/801.jpg",
+        "description": "South along Eastern Hutt Rd",
+        "group": "Wellington Local Roads"
+      },
+      {
+        "id": 802,
+        "name": "Stokes Valley Roundabout EB",
+        "region": {
+          "id": 9,
+          "name": "Wellington"
+        },
+        "latitude": -41.160891,
+        "longitude": 174.981314,
+        "direction": "Eastbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/802.jpg",
+        "description": "East along Stokes Valley Rd",
+        "group": "Wellington Local Roads"
+      },
+      {
+        "id": 745,
+        "name": "SH6 Haast Bridge",
+        "region": {
+          "id": 12,
+          "name": "West Coast"
+        },
+        "latitude": -43.859501,
+        "longitude": 169.044762,
+        "direction": "Northbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/745.jpg",
+        "description": "Looking North-Bound from Haast Junction to Haast River Bridge",
+        "highway": "SH6",
+        "group": "SH6"
+      },
+      {
+        "id": 664,
+        "name": "SH6 Franz Josef",
+        "region": {
+          "id": 12,
+          "name": "West Coast"
+        },
+        "latitude": -43.388934,
+        "longitude": 170.181985,
+        "direction": "Northbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/664.jpg",
+        "description": "North along SH6 in Franz Josef township",
+        "highway": "SH6",
+        "group": "SH6"
+      },
+      {
+        "id": 662,
+        "name": "SH6 Fox Glacier",
+        "region": {
+          "id": 12,
+          "name": "West Coast"
+        },
+        "latitude": -43.466945,
+        "longitude": 170.017262,
+        "direction": "Northbound",
+        "offline": false,
+        "underMaintenance": false,
+        "imageUrl": "/camera/662.jpg",
+        "description": "North along SH6 into Fox Glacier township",
+        "highway": "SH6",
+        "group": "SH6"
+      }
+    ]
+  }
+}
